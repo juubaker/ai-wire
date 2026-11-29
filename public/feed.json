@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "date": "2026-11-28",
+      "source": "Ollama",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Ollama v0.40.20 Release",
+      "summary": "Ollama released v0.40.20 with improvements to llama-server and other optimizations. This update enhances performance and reliability for developers using Llama models.",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "flagged": "",
+      "id": "live-1795951017938-0",
+      "type": "API & tooling",
+      "models": [
+        "llama"
+      ],
+      "via": "ollama"
+    },
+    {
       "date": "2026-11-27",
       "source": "Hugging Face",
       "tier": "Primary",
@@ -2144,25 +2160,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-12",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Amplitude Uses OpenAI for Faster Product Development",
-      "summary": "Amplitude uses OpenAI models to build a proactive product agent that ships changes in 1–2 days. This improves development speed and impact measurement for product teams.",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "flagged": "",
-      "id": "live-1794530168992-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1795845112979,
+  "checkedAt": 1795951017950,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

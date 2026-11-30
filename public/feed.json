@@ -2,6 +2,36 @@
   "items": [
     {
       "date": "2026-11-30",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Agents reshape software engineering",
+      "summary": "Google's Gemini 4 and autonomous agents are transforming software engineering practices, streamlining development processes and enhancing productivity.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "flagged": "",
+      "id": "live-1796072923702-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Step 5 on AI Gateway",
+      "summary": "Vercel makes Step 5 available on AI Gateway, enabling complex tasks like code writing and testing with fewer tokens and expanded context window.",
+      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1796072923702-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-11-30",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "business",
@@ -2134,39 +2164,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-13",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "ChatGPT Wallet",
-      "summary": "OpenAI introduces ChatGPT Wallet, a secure payment method for agents in ChatGPT Work, Codex, and other platforms, allowing user-approved purchases with existing card protections.",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "flagged": "",
-      "id": "live-1794597464014-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-13",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "UniPipe for Deadline-Constrained DNN Workflows",
-      "summary": "UniPipe unifies inference serving and fine-tuning for DNN surrogates in real-time workflows. It enables dynamic adaptation to evolving input distributions while maintaining accuracy and throughput.",
-      "url": "https://arxiv.org/abs/2611.14748",
-      "flagged": "",
-      "id": "live-1794569232769-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796069158200,
+  "checkedAt": 1796072924228,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

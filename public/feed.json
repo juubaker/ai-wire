@@ -2,6 +2,52 @@
   "items": [
     {
       "date": "2026-11-30",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "business",
+      "title": "Netomi unlocks agentic web for enterprise",
+      "summary": "OpenAI's Netomi enables enterprises to create personalized digital experiences using agentic systems. This helps engineers build more dynamic and customer-focused applications.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "flagged": "",
+      "id": "live-1796069158180-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "New model training control for Search Services History",
+      "summary": "Google allows users to opt out of AI training using their Search, Maps, and Shopping history, providing more control over data usage. This impacts how developers manage user data in their applications.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "flagged": "",
+      "id": "live-1796069158180-1",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Calibration in LLMs: A New Framework",
+      "summary": "A paper introduces a framework for calibrating large language models, addressing issues like hallucination and homogenization. This helps developers build more reliable and accurate systems.",
+      "url": "https://arxiv.org/abs/2611.34956",
+      "flagged": "",
+      "id": "live-1796069158180-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-11-30",
       "source": "Mistral",
       "tier": "Primary",
       "section": "product",
@@ -2118,51 +2164,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-13",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "KernelMosaic Dataset for CUDA Kernel Generation",
-      "summary": "An open dataset pairs diverse CUDA tasks with verified solutions, enabling training of LLMs to generate efficient GPU code for engineering applications.",
-      "url": "https://arxiv.org/abs/2611.14604",
-      "flagged": "",
-      "id": "live-1794563386726-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-13",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Abstention Is Not Threshold Compliance",
-      "summary": "Researchers show how explicit scoring rules in prompts can improve model reliability by increasing abstention rates. This affects how systems handle uncertainty in real-world applications.",
-      "url": "https://arxiv.org/abs/2611.14661",
-      "flagged": "",
-      "id": "live-1794558975317-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-13",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "MITRA-Swarm for Classical Machine Translation",
-      "summary": "A new multi-agent architecture improves translation of classical Sanskrit by injecting linguistic structure, enabling better handling of complex grammatical features.",
-      "url": "https://arxiv.org/abs/2611.14675",
-      "flagged": "",
-      "id": "live-1794558975317-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796063200802,
+  "checkedAt": 1796069158200,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

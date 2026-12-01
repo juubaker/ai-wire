@@ -5,6 +5,22 @@
       "source": "Google DeepMind",
       "tier": "Primary",
       "section": "product",
+      "title": "Scientific Data Curation with Antigravity",
+      "summary": "Google DeepMind introduces Antigravity for accurate scientific data curation and citation verification, turning papers into datasets and verified manuscripts. This improves the reliability of data used in research and development.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "flagged": "",
+      "id": "live-1796150986576-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Google DeepMind",
+      "tier": "Primary",
+      "section": "product",
       "title": "CellGemma for Cancer Research",
       "summary": "Google DeepMind's CellGemma predicts cell responses to accelerate cancer research, offering new tools for scientific data curation and citation verification.",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -2160,23 +2176,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-16",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Hy4 Flash",
-      "summary": "Hy4 Flash from Tencent is now available on AI Gateway with a 50% discount, offering lower-cost, high-performance model capabilities.",
-      "url": "https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off",
-      "flagged": "",
-      "id": "live-1794869164164-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796145753853,
+  "checkedAt": 1796150986603,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

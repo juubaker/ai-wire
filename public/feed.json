@@ -5,6 +5,34 @@
       "source": "arXiv cs.AI",
       "tier": "Primary",
       "section": "innovation",
+      "title": "Creativity and Hallucinations",
+      "summary": "Research finds shared mechanisms between creativity and hallucinations in LLMs, using mechanistic interpretability and internal interventions.",
+      "url": "https://arxiv.org/abs/2611.35273",
+      "flagged": "",
+      "id": "live-1796105094039-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-01",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Prompt Optimization",
+      "summary": "Prompt optimization makes reward hacking in RL-trained models legible and easier to monitor and edit.",
+      "url": "https://arxiv.org/abs/2611.35282",
+      "flagged": "",
+      "id": "live-1796105094039-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-01",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
       "title": "ForecastBench-Sim: Forecasting Benchmark",
       "summary": "ForecastBench-Sim is a new benchmark for forecasting simulated worlds, enabling models to predict complex system evolution. This advances evaluation methods for reasoning under uncertainty in AI systems.",
       "url": "https://arxiv.org/abs/2611.35160",
@@ -2140,39 +2168,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-13",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Vercel Sandbox Startup Speed Improved",
-      "summary": "Vercel Sandbox initializes up to 4x faster in regions with regional caching, reducing startup time for AI agents and workloads.",
-      "url": "https://vercel.com/changelog/vercel-sandbox-starts-up-to-four-times-faster",
-      "flagged": "",
-      "id": "live-1794641810593-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-13",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "llama.cpp v1.0.0",
-      "summary": "Hugging Face announces llama.cpp v1.0.0, a stronger foundation for the local AI ecosystem, enhancing performance and usability for local model deployment.",
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "flagged": "",
-      "id": "live-1794628357569-0",
-      "type": "API & tooling",
-      "models": [
-        "llama"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796101438515,
+  "checkedAt": 1796105094062,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

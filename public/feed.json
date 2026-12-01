@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-01",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "BYOK Teams Use Own Keys for Fallback",
+      "summary": "Vercel allows BYOK teams to use their own keys for fallback in AI Gateway, improving compliance and control over API requests.",
+      "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "flagged": "",
+      "id": "live-1796155091876-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-01",
       "source": "Google DeepMind",
       "tier": "Primary",
       "section": "product",
@@ -2162,23 +2176,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-16",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Private Inference",
-      "summary": "Private Inference connects your own model endpoints to AI Gateway, allowing enterprises to manage private and catalog models in one place.",
-      "url": "https://vercel.com/changelog/ai-gateway-now-supports-private-inference",
-      "flagged": "",
-      "id": "live-1794869164164-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796150986603,
+  "checkedAt": 1796155092143,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

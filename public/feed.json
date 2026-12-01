@@ -2,6 +2,38 @@
   "items": [
     {
       "date": "2026-12-01",
+      "source": "Google DeepMind",
+      "tier": "Primary",
+      "section": "product",
+      "title": "CellGemma for Cancer Research",
+      "summary": "Google DeepMind's CellGemma predicts cell responses to accelerate cancer research, offering new tools for scientific data curation and citation verification.",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "flagged": "",
+      "id": "live-1796145753845-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Anthropic SDK",
+      "tier": "Primary",
+      "section": "product",
+      "title": "SDK v1.16.0 with Claude Managed Agents",
+      "summary": "Anthropic SDK v1.16.0 adds support for Claude Managed Agents on Amazon Bedrock, enabling concurrent session tool calls and improved error handling.",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
+      "flagged": "",
+      "id": "live-1796145753845-1",
+      "type": "API & tooling",
+      "models": [
+        "claude"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-01",
       "source": "Mistral",
       "tier": "Primary",
       "section": "product",
@@ -2142,37 +2174,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-16",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "LoRAWeaver: Adapter Routing",
-      "summary": "A model-agnostic method for routing LoRA adapters without retraining, improving inference efficiency.",
-      "url": "https://arxiv.org/abs/2611.17340",
-      "flagged": "",
-      "id": "live-1794812892801-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-16",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Model Annealing: Data-Efficient Learning",
-      "summary": "A training method that uses review and consolidation to improve model performance with limited data.",
-      "url": "https://arxiv.org/abs/2611.17524",
-      "flagged": "",
-      "id": "live-1794812892801-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796142070244,
+  "checkedAt": 1796145753853,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

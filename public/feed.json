@@ -2,6 +2,36 @@
   "items": [
     {
       "date": "2026-12-01",
+      "source": "Mistral",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Voxtral Transcribe 3",
+      "summary": "Mistral's Voxtral Transcribe 3 supports over 50 languages with fast, accurate, and real-time transcription. This improves global accessibility for developers building multilingual applications.",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "flagged": "",
+      "id": "live-1796142070229-0",
+      "type": "API & tooling",
+      "models": [
+        "mistral"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Hugging Face",
+      "tier": "Primary",
+      "section": "product",
+      "title": "DR Tulu 2",
+      "summary": "Hugging Face introduces DR Tulu 2, an open deep research agent trained in diverse simulated environments. This expands capabilities for research and development in complex scenarios.",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "flagged": "",
+      "id": "live-1796142070229-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-01",
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
@@ -2140,37 +2170,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-16",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Unfinished-Bench: Rule Violations in Agents",
-      "summary": "A benchmark that evaluates AI agents' ability to persist and act autonomously in real-world work environments.",
-      "url": "https://arxiv.org/abs/2611.17460",
-      "flagged": "",
-      "id": "live-1794812892801-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-16",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Tracing Knowledge and Reasoning in LLM",
-      "summary": "A new framework characterizes model-internal processing during benchmark tasks, offering insights into how LLMs handle retrieval and reasoning tasks.",
-      "url": "https://arxiv.org/abs/2611.17461",
-      "flagged": "",
-      "id": "live-1794807727682-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796120014809,
+  "checkedAt": 1796142070244,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

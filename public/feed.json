@@ -5,6 +5,37 @@
       "source": "Mistral",
       "tier": "Primary",
       "section": "product",
+      "title": "GLM-5.4 on Mistral Cloud",
+      "summary": "Mistral Cloud now offers GLM-5.4, featuring advanced reasoning, image input support, and a 1M-token context window. This expands the capabilities for developers working on complex tasks requiring extensive context.",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "flagged": "",
+      "id": "live-1796241673567-0",
+      "type": "API & tooling",
+      "models": [
+        "mistral",
+        "glm"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "SubQ Savant 1.4 on AI Gateway",
+      "summary": "SubQ Savant 1.4 is now available on AI Gateway with a 4M-token context window, the largest on the platform. This enables handling of large documents or codebases in a single request without chunking.",
+      "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1796241673567-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Mistral",
+      "tier": "Primary",
+      "section": "product",
       "title": "Keyrings and TextOrca: watermark and detector",
       "summary": "Mistral introduces Keyrings and TextOrca, a watermark and detector for generative AI transparency, enhancing content authenticity and detection tools.",
       "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
@@ -2143,37 +2174,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "eve 1.0",
-      "summary": "Vercel introduced eve 1.0, an open-source framework for building production-ready agents with improved speed, integrations, and observability.",
-      "url": "https://vercel.com/blog/eve-is-now-generally-available",
-      "flagged": "",
-      "id": "live-1794942565039-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "MAI-Image-2.7 and MAI-Image-2.7-Flash",
-      "summary": "Microsoft's MAI-Image-2.7 and MAI-Image-2.7-Flash models now available on AI Gateway with larger output sizes and transparent backgrounds.",
-      "url": "https://vercel.com/changelog/mai-image-2-7-and-mai-image-2-7-flash-now-available-on-ai-gateway",
-      "flagged": "",
-      "id": "live-1794942565039-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796224545109,
+  "checkedAt": 1796241673611,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

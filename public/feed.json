@@ -5,6 +5,20 @@
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
+      "title": "PureLoRA+: Rethinking Joint Training for Multimodal Continual Instruction Tuning",
+      "summary": "PureLoRA+ outperforms joint training by learning task-specific adaptations separately and combining experts through soft routing.",
+      "url": "https://arxiv.org/abs/2612.00077",
+      "flagged": "",
+      "id": "live-1796218783739-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
       "title": "SLED: Evaluating LLMs as Answerers and Judges",
       "summary": "SLED provides a framework for systematically evaluating LLMs in legal QA tasks, focusing on answer quality, judge consistency, and alignment with human experts in low-resource domains.",
       "url": "https://arxiv.org/abs/2612.00337",
@@ -2157,23 +2171,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Read, Route, Patch: Robust Test-Time Evolution for LLM Agents",
-      "summary": "LLM agents can improve decision-making through test-time evolution. Trident enhances memory reading, behavioral exploration, and harness evolution for better performance.",
-      "url": "https://arxiv.org/abs/2611.18585",
-      "flagged": "",
-      "id": "live-1794905844737-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796206676065,
+  "checkedAt": 1796218783749,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,66 @@
   "items": [
     {
       "date": "2026-12-02",
+      "source": "Mistral",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Keyrings and TextOrca: watermark and detector",
+      "summary": "Mistral introduces Keyrings and TextOrca, a watermark and detector for generative AI transparency, enhancing content authenticity and detection tools.",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "flagged": "",
+      "id": "live-1796224545092-0",
+      "type": "API & tooling",
+      "models": [
+        "mistral"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Mistral",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Content authenticity tools",
+      "summary": "Mistral launches tools for content authenticity and detection, improving transparency in generative AI outputs.",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "flagged": "",
+      "id": "live-1796224545092-1",
+      "type": "API & tooling",
+      "models": [
+        "mistral"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Hugging Face",
+      "tier": "Primary",
+      "section": "product",
+      "title": "EVA-Bench multilingual",
+      "summary": "Hugging Face expands EVA-Bench to support multilingual evaluation, providing insights beyond English-only benchmarks.",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "flagged": "",
+      "id": "live-1796224545092-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Cloudflare",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Varlock joins Cloudflare",
+      "summary": "Cloudflare acquires Varlock to enhance environment variable security and schema validation in AI workflows.",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "flagged": "",
+      "id": "live-1796224545092-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
@@ -2111,69 +2171,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Gemini Tasks Free",
-      "summary": "Google offers free Gemini tasks in six countries with new features and deeper Workspace integration. This lowers the cost of using Gemini for productivity tasks.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "flagged": "",
-      "id": "live-1794936968061-0",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Not All Data Leakage Is Equal",
-      "summary": "A controlled benchmark showing how different data leakage mechanisms affect evaluation inflation in tabular classification. This helps understand and mitigate evaluation risks in ML models.",
-      "url": "https://arxiv.org/abs/2611.18598",
-      "flagged": "",
-      "id": "live-1794936968061-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "NATO Cyber Defense Collaboration",
-      "summary": "OpenAI is collaborating with NATO and allied cyber agencies to enhance vulnerability detection and system protection using AI. This partnership could influence how security tools are integrated into LLM systems.",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "flagged": "",
-      "id": "live-1794910809001-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Epistemic Infantilization in LLMs",
-      "summary": "A new paper quantifies how LLMs reduce technical depth when disability is disclosed before expert queries. This could impact how systems handle identity-based bias in tutoring and knowledge retrieval.",
-      "url": "https://arxiv.org/abs/2611.18583",
-      "flagged": "",
-      "id": "live-1794910809001-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796218783749,
+  "checkedAt": 1796224545109,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

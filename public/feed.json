@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "date": "2026-12-02",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "OpenAI Python SDK v3.62.2",
+      "summary": "OpenAI released a new version of its Python SDK with support for websockets 17 in the realtime extra. This update improves the SDK's capabilities for real-time communication in LLM applications.",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+      "flagged": "",
+      "id": "live-1796191399953-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+      "summary": "A new benchmark for evaluating text-to-image models on complex and long-text image generation tasks, covering 1,600 samples across 8 domains. This provides a more accurate assessment of model capabilities for real-world applications.",
+      "url": "https://arxiv.org/abs/2611.38066",
+      "flagged": "",
+      "id": "live-1796191399953-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "GLM 5.4 now available on AI Gateway",
+      "summary": "Vercel now offers GLM 5.4, a new flagship model from Z.ai for coding and agentic work, built on a Loop Transformer architecture. This expands the capabilities of AI Gateway for developers and researchers.",
+      "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1796191399953-2",
+      "type": "API & tooling",
+      "models": [
+        "glm"
+      ],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-01",
       "source": "Vercel",
       "tier": "Primary",
@@ -2128,55 +2174,9 @@
         "phi"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Advancing Quantization for R&R Models",
-      "summary": "This paper explores microscaling formats to enable aggressive quantization for R&R models without sacrificing accuracy. It addresses the stringent precision requirements for recommendation and ranking systems in digital advertising.",
-      "url": "https://arxiv.org/abs/2611.17501",
-      "flagged": "",
-      "id": "live-1794900456715-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-16",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "ChatGPT for Academic Researchers",
-      "summary": "OpenAI expands free access to frontier models for 200,000 researchers globally, enhancing academic research capabilities and promoting open access to advanced AI tools.",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "flagged": "",
-      "id": "live-1794900456715-3",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-16",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "ChatGPT for Healthcare",
-      "summary": "OpenAI introduces computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "flagged": "",
-      "id": "live-1794875783572-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796162480915,
+  "checkedAt": 1796191399987,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

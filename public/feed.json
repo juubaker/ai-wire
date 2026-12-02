@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-02",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "SLED: Evaluating LLMs as Answerers and Judges",
+      "summary": "SLED provides a framework for systematically evaluating LLMs in legal QA tasks, focusing on answer quality, judge consistency, and alignment with human experts in low-resource domains.",
+      "url": "https://arxiv.org/abs/2612.00337",
+      "flagged": "",
+      "id": "live-1796206676050-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2157,23 +2171,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Quantize, Qualify, Rerank: A Recipe for Compressing LLMs Without Losing Quality",
-      "summary": "A method to compress large language models without quality loss. Uses metric analysis and model adjustments to maintain performance.",
-      "url": "https://arxiv.org/abs/2611.18587",
-      "flagged": "",
-      "id": "live-1794905844737-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796195084021,
+  "checkedAt": 1796206676065,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-02",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Trustworthy AI for Aviation Safety",
+      "summary": "A framework for trustworthy AI in aviation safety integrates ontology-defined prediction, graph learning, and confidence-based human oversight, enhancing reliability for critical systems.",
+      "url": "https://arxiv.org/abs/2612.00376",
+      "flagged": "",
+      "id": "live-1796254049515-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-02",
       "source": "Mistral",
       "tier": "Primary",
       "section": "product",
@@ -2158,25 +2172,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "GPT-6.2 Astra and Sol",
-      "summary": "OpenAI released GPT-6.2 Astra and Sol, improving coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "flagged": "",
-      "id": "live-1794942565039-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796241673611,
+  "checkedAt": 1796254049540,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "date": "2026-12-03",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "How we measure alignment",
+      "summary": "OpenAI outlines methods for measuring model alignment through static evals, monitoring, and adversarial auditing, providing transparency on limitations and capabilities.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "flagged": "",
+      "id": "live-1796325108184-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Mid-conversation instructions in Gemini API",
+      "summary": "Google introduces mid-conversation instruction updates in the Gemini API, allowing dynamic changes to system instructions and tools while preserving the prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "flagged": "",
+      "id": "live-1796325108184-1",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Hugging Face",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Molmo 3: 3D understanding and grounding",
+      "summary": "Hugging Face introduces Molmo 3, an open vision-language model that brings 3D understanding and grounding capabilities to multimodal tasks.",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "flagged": "",
+      "id": "live-1796325108184-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Anthropic SDK",
+      "tier": "Primary",
+      "section": "product",
+      "title": "SDK v1.17.0 with analytics and error handling",
+      "summary": "Anthropic's SDK v1.17.0 adds analytics, improved error handling, and retry mechanisms for failed connections, enhancing reliability and debugging.",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
+      "flagged": "",
+      "id": "live-1796325108184-3",
+      "type": "API & tooling",
+      "models": [
+        "claude"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "DualBO for prompt search",
+      "summary": "DualBO is a new framework for prompt search that combines diversity-aware candidate generation with semantics-behavior coupled Bayesian optimization, improving search space exploration and reliability.",
+      "url": "https://arxiv.org/abs/2612.02673",
+      "flagged": "",
+      "id": "live-1796325108184-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "PreLat for cross-family model communication",
+      "summary": "PreLat is a novel cross-family interface that uses prefill states to build latent messages between models, enabling efficient communication without decoding.",
+      "url": "https://arxiv.org/abs/2612.02983",
+      "flagged": "",
+      "id": "live-1796325108184-5",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-02",
       "source": "arXiv",
       "tier": "Primary",
@@ -2084,97 +2174,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-18",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Gemini App Supports Lower-Memory Devices",
-      "summary": "Google Gemini app now supports lower-memory Android devices, enabling access to Gemini Live and custom image creation on phones.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "flagged": "",
-      "id": "live-1795033033648-0",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-18",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "CrisisBench: Crisis Counseling AI Benchmark",
-      "summary": "CrisisBench is a privacy-preserving benchmark for evaluating single- and multi-turn crisis counseling AI, with 1,085 tasks from de-identified conversations.",
-      "url": "https://arxiv.org/abs/2611.21622",
-      "flagged": "",
-      "id": "live-1795033033648-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-18",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "RAW: Refusal Aversion in Deployed LLMs",
-      "summary": "RAW measures user-side cost of refusal in deployed LLMs, using LLM stochasticity as a natural experiment to assess refusal behavior.",
-      "url": "https://arxiv.org/abs/2611.21641",
-      "flagged": "",
-      "id": "live-1795033033648-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-18",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "DeltaHarness: Self-Evolving Tool Execution",
-      "summary": "DeltaHarness adapts agent harnesses from cold-start measurements, using observed responses to update runtime dispatch and revise execution plans.",
-      "url": "https://arxiv.org/abs/2611.21688",
-      "flagged": "",
-      "id": "live-1795033033648-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-18",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "AdaFlowLite: Non-blocking Inference on Mobile Data",
-      "summary": "AdaFlowLite enables scalable, non-blocking inference on asynchronous mobile data with diverse and dynamic sensor inputs.",
-      "url": "https://arxiv.org/abs/2611.21691",
-      "flagged": "",
-      "id": "live-1795033033648-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-17",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "GPT-6.2 Astra and Sol API Availability",
-      "summary": "OpenAI makes GPT-6.2 Astra and Sol available on AI Gateway, enabling developers to access advanced coding and professional output capabilities with lower latency and cost.",
-      "url": "https://vercel.com/changelog/gpt-6-2-astra-and-sol-now-available-on-ai-gateway",
-      "flagged": "",
-      "id": "live-1794947348416-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796254049540,
+  "checkedAt": 1796325108199,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

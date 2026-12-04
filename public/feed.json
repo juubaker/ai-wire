@@ -5,6 +5,78 @@
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
+      "title": "OpenAI Python SDK v3.63.0",
+      "summary": "The OpenAI Python SDK now supports monthly spend limits on project API keys, improving cost management for developers.",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+      "flagged": "",
+      "id": "live-1796343242534-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Hugging Face",
+      "tier": "Primary",
+      "section": "product",
+      "title": "VisionPsy2: On-Device VLMs",
+      "summary": "Hugging Face launches VisionPsy2, a vision-language model optimized for on-device use with sub-1B parameters, enhancing efficiency for mobile applications.",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "flagged": "",
+      "id": "live-1796343242534-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "AI SDK 7.1 Release",
+      "summary": "Vercel's AI SDK 7.1 adds control over long-running tasks and loops, improving the durability and scalability of AI workflows.",
+      "url": "https://vercel.com/blog/ai-sdk-7-1",
+      "flagged": "",
+      "id": "live-1796343242534-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Imagine Before You Answer: Multi-Turn Dialogue Planning",
+      "summary": "A new method for inference-time planning in multi-turn dialogue improves conversational outcomes by simulating future interactions.",
+      "url": "https://arxiv.org/abs/2612.02814",
+      "flagged": "",
+      "id": "live-1796343242534-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "SOM-Gold: Hyperspectral Mineral Exploration",
+      "summary": "SOM-Gold is a comparative representation learning framework for hyperspectral mineral exploration, enabling unsupervised clustering of spectral data.",
+      "url": "https://arxiv.org/abs/2612.02464",
+      "flagged": "",
+      "id": "live-1796343242534-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
       "title": "How we measure alignment",
       "summary": "OpenAI outlines methods for measuring model alignment through static evals, monitoring, and adversarial auditing, providing transparency on limitations and capabilities.",
       "url": "https://openai.com/index/how-we-measure-alignment",
@@ -2098,85 +2170,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "180B Parameters, 32GB RAM MoE Inference",
-      "summary": "A breakthrough in large-scale model inference, pushing the limits of MoE with high parameter counts and memory efficiency for complex tasks.",
-      "url": "https://huggingface.co/blog/moe-expert-streaming",
-      "flagged": "",
-      "id": "live-1795068976862-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-18",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Managing Frontier AI Risk",
-      "summary": "OpenAI outlines its approach to managing risk from training to deployment, including model alignment, sandboxing, and monitoring. This provides a framework for safer AI development.",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "flagged": "",
-      "id": "live-1795053593196-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-18",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "GPT-6 Astra Optimizes Chip Design",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design.",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "flagged": "",
-      "id": "live-1795043298078-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-18",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "DaisyRose-27B Advances Post-Training Efficiency",
-      "summary": "DaisyRose-27B pushes the frontier of post-training efficiency, offering significant improvements in model performance and resource utilization.",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "flagged": "",
-      "id": "live-1795043298078-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-18",
-      "source": "Google DeepMind",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Gemini 4 Neon",
-      "summary": "Google DeepMind launches Gemini 4 Neon, a new variant of the Gemini model optimized for specific use cases.",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "flagged": "",
-      "id": "live-1795038019112-1",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796325108199,
+  "checkedAt": 1796343242545,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

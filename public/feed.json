@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-03",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "MAI-Transcribe-2.5 on AI Gateway",
+      "summary": "Vercel now offers MAI-Transcribe-2.5, a high-speed audio transcription tool from Microsoft AI, capable of transcribing an hour of audio in under six seconds across 65 languages with speaker diarization and custom keyword support. This improves the efficiency of audio processing workflows.",
+      "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1796347092825-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2156,23 +2170,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "SpecLook: Fast Agentic MLLMs",
-      "summary": "A method to speculate where models should look for efficient and reliable reasoning, reducing latency in multi-step tasks.",
-      "url": "https://arxiv.org/abs/2611.23483",
-      "flagged": "",
-      "id": "live-1795068976862-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796343242545,
+  "checkedAt": 1796347092837,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

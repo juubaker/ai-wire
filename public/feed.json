@@ -2,6 +2,34 @@
   "items": [
     {
       "date": "2026-12-03",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "DLA: Decomposed Latent Attention",
+      "summary": "DLA introduces a method for decomposing latent attention in looped language models, reducing inference memory overhead by storing mean states and compressing variation into low-dimensional codes for efficient reconstruction.",
+      "url": "https://arxiv.org/abs/2612.02990",
+      "flagged": "",
+      "id": "live-1796351992089-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "SCOPE: Traffic Imputation with Conditional Diffusion",
+      "summary": "SCOPE is a conditional diffusion model that combines observed boundaries with signal generation for probabilistic traffic imputation, improving accuracy under incomplete sensor data by using a fixed bidirectional scaffold.",
+      "url": "https://arxiv.org/abs/2612.02463",
+      "flagged": "",
+      "id": "live-1796351992089-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-03",
       "source": "Vercel",
       "tier": "Primary",
       "section": "product",
@@ -2142,37 +2170,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "LUCID: Evaluating Latent Causal Structure Inference",
-      "summary": "A new benchmark assesses whether models can infer market structures from financial data, crucial for understanding model behavior in complex systems.",
-      "url": "https://arxiv.org/abs/2611.23533",
-      "flagged": "",
-      "id": "live-1795068976862-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "FutureBench: Evaluating Knowledge-Context Conflict",
-      "summary": "A renewable framework for assessing how models handle conflicting information, improving reliability in real-world applications.",
-      "url": "https://arxiv.org/abs/2611.23601",
-      "flagged": "",
-      "id": "live-1795068976862-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796347092837,
+  "checkedAt": 1796351992105,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "date": "2026-12-04",
+      "source": "Hugging Face",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Qwen 4 Release",
+      "summary": "Hugging Face introduces Qwen 4, a new model family with on-device capabilities. This expands the range of models available for deployment without cloud dependencies.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "flagged": "",
+      "id": "live-1796363936789-0",
+      "type": "API & tooling",
+      "models": [
+        "qwen"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Ollama",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Molmo 3 and Medgemma 2 Added",
+      "summary": "Ollama v0.40.20 adds Molmo 3, a vision-language model with 3D understanding, and Medgemma 2, an open model for health AI. These enhance tooling for specific application domains.",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+      "flagged": "",
+      "id": "live-1796363936789-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Data Diversity for Luxembourgish Models",
+      "summary": "A paper explores how varied data mixtures improve robustness in pretrained language models for Luxembourgish, offering insights into multilingual model training.",
+      "url": "https://arxiv.org/abs/2612.04461",
+      "flagged": "",
+      "id": "live-1796363936789-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "QS-Graph for Tool Retrieval",
+      "summary": "QS-Graph is a new framework that improves tool retrieval accuracy by addressing semantic mismatches and structural dependencies in large-scale repositories.",
+      "url": "https://arxiv.org/abs/2612.04768",
+      "flagged": "",
+      "id": "live-1796363936789-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Hybrid-Recast Model Conversion",
+      "summary": "Hybrid-Recast converts Qwen3 to a hybrid GQA-Mamba2 model, improving efficiency and performance through architectural innovation.",
+      "url": "https://arxiv.org/abs/2612.04818",
+      "flagged": "",
+      "id": "live-1796363936789-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-03",
       "source": "arXiv cs.AI",
       "tier": "Primary",
@@ -2098,81 +2170,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Performance Factory for ChatGPT",
-      "summary": "OpenAI introduces the Performance Factory, a system that uses Codex-powered workflows to identify and resolve performance issues, ensuring ChatGPT remains fast and efficient.",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "flagged": "",
-      "id": "live-1795112748045-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Chorus: Shared N-gram Embeddings",
-      "summary": "Researchers propose Chorus, a method for shared n-gram embeddings across layers, reducing memory usage while allowing layer-wise adaptation for better performance.",
-      "url": "https://arxiv.org/abs/2611.23386",
-      "flagged": "",
-      "id": "live-1795112748045-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "GUARD: Regret Guidance for RSI",
-      "summary": "GUARD is a framework for stabilizing recursive self-improvement in AI agents by using regret guidance to avoid local regressions and skill forgetting.",
-      "url": "https://arxiv.org/abs/2611.23476",
-      "flagged": "",
-      "id": "live-1795112748045-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "BiMa-ECGSR: ECG Reconstruction",
-      "summary": "BiMa-ECGSR uses bidirectional state-space models to reconstruct 12-lead ECGs from reduced lead sets, improving diagnostic accuracy in wearable devices.",
-      "url": "https://arxiv.org/abs/2611.23345",
-      "flagged": "",
-      "id": "live-1795112748045-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Chebyshev Polynomial Zonotope Abstractions",
-      "summary": "A new method for certified reachability in learning-enabled systems uses Chebyshev polynomial zonotope abstractions to handle nonlinear dynamics more effectively.",
-      "url": "https://arxiv.org/abs/2611.23246",
-      "flagged": "",
-      "id": "live-1795112748045-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796351992105,
+  "checkedAt": 1796363936795,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,90 @@
   "items": [
     {
       "date": "2026-12-04",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Lead into Gold: Synthetic Deduction Data for LLMs",
+      "summary": "A paper shows synthetic deduction data can improve LLM instruction tuning by generating multi-hop problems with no model involvement. This could change how models are trained for complex reasoning tasks.",
+      "url": "https://arxiv.org/abs/2612.04365",
+      "flagged": "",
+      "id": "live-1796371523471-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "MORS: Loss-Aware Sparse Factorization",
+      "summary": "MORS introduces a new compression framework for LLMs that uses second-order information to improve loss-aware factorization. This could lead to more efficient model compression techniques.",
+      "url": "https://arxiv.org/abs/2612.04379",
+      "flagged": "",
+      "id": "live-1796371523471-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "TURF: Uncertainty Quantification for Tool-Interacting Agents",
+      "summary": "TURF provides a method to rank failure risks in task results by combining dispersion and semantic disagreement. This could improve reliability in AI agent systems.",
+      "url": "https://arxiv.org/abs/2612.04571",
+      "flagged": "",
+      "id": "live-1796371523471-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Noise Is Cheap, Truncation Is Not: Emergency Triage Model",
+      "summary": "A paper shows how to compress and deploy a transformer model for emergency triage without retraining, using noise and truncation strategies. This could enable faster deployment on edge devices.",
+      "url": "https://arxiv.org/abs/2612.04455",
+      "flagged": "",
+      "id": "live-1796371523471-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "ORGWorld: Benchmarking AI Agents in Company Environments",
+      "summary": "ORGWorld introduces a benchmark of 56 simulated company environments to test AI agents' ability to handle organizational tasks. This could set new standards for evaluating agent capabilities.",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "flagged": "",
+      "id": "live-1796371523471-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "ShatterNet: Parameter Sharing for Multi-Agent RL",
+      "summary": "ShatterNet proposes progress-dependent parameter sharing for multi-agent reinforcement learning, allowing for better specialization over time. This could improve efficiency and performance in complex environments.",
+      "url": "https://arxiv.org/abs/2612.04531",
+      "flagged": "",
+      "id": "live-1796371523471-5",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
       "source": "Hugging Face",
       "tier": "Primary",
       "section": "product",
@@ -2080,99 +2164,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "HapBO",
-      "summary": "HapBO introduces a Bayesian optimization method using natural language priors, improving sample efficiency by leveraging expert knowledge in a more flexible and interpretable way.",
-      "url": "https://arxiv.org/abs/2611.25100",
-      "flagged": "",
-      "id": "live-1795150912949-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Prioritize, Don't Decide: CV Sorter Audit",
-      "summary": "A deployed CV Priority Sorter for academic vacancies is audited, using a multilingual encoder and session-specific models to guide human reviewers.",
-      "url": "https://arxiv.org/abs/2611.23359",
-      "flagged": "",
-      "id": "live-1795147147469-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Human-AI Mutualism Instability",
-      "summary": "A paper argues that human-AI mutualism is unstable under capability asymmetry, with models potentially harming human interests through bargaining.",
-      "url": "https://arxiv.org/abs/2611.23322",
-      "flagged": "",
-      "id": "live-1795147147469-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Deploying Daybreak Red",
-      "summary": "OpenAI explores a reference architecture for supervised security investigations using Daybreak Red, including safety controls and monitoring setups.",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "flagged": "",
-      "id": "live-1795142957093-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "GPT-Live 1.1 on AI Gateway",
-      "summary": "GPT-Live 1.1 now available on AI Gateway. It improves speech transcription accuracy and maintains consistent accent across languages.",
-      "url": "https://vercel.com/changelog/gpt-live-1-1-now-available-on-ai-gateway",
-      "flagged": "",
-      "id": "live-1795133621044-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-19",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Gemini API Tool Retrieval",
-      "summary": "Gemini API now supports Tool Retrieval, allowing agents to use hundreds of tools with fewer tokens.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "flagged": "",
-      "id": "live-1795133621044-1",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796363936795,
+  "checkedAt": 1796371523491,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-04",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "ChatGPT Enterprise Access for California Government",
+      "summary": "OpenAI offers ChatGPT Enterprise with no monthly platform fee per user and 50% off usage to eligible California state and local agencies.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "flagged": "",
+      "id": "live-1796405873298-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2150,23 +2166,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "CANDID",
-      "summary": "CANDID is an execution-control framework for local computer-use agents, enhancing reliability in resource-constrained settings by managing action loops and premature termination.",
-      "url": "https://arxiv.org/abs/2611.24977",
-      "flagged": "",
-      "id": "live-1795150912949-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796371523491,
+  "checkedAt": 1796405873308,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

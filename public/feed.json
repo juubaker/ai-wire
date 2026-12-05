@@ -1,6 +1,80 @@
 {
   "items": [
     {
+      "date": "2026-12-05",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "OpenAI Python SDK v3.65.0",
+      "summary": "New SDK version adds grouping of completions by window, improving cost tracking.",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+      "flagged": "",
+      "id": "live-1796468305110-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "OpenAI Python SDK v3.64.0",
+      "summary": "Breaking changes and new features include support for custom HTTPS providers and improved cost tracking.",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+      "flagged": "",
+      "id": "live-1796468305110-1",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Amazon Ergo 1.0 in Token Pass",
+      "summary": "New model available with 1M-token context window and tool calling, offering cost-effective on-device use.",
+      "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "flagged": "",
+      "id": "live-1796468305110-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Vercel CLI supports OIDC token exchange",
+      "summary": "Secure alternative to PATs for CI/CD workflows, improving access control and security.",
+      "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+      "flagged": "",
+      "id": "live-1796468305110-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Ollama",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Ollama v0.40.21",
+      "summary": "New Qwen4-35B-A3B model added, along with updates to build and documentation.",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "flagged": "",
+      "id": "live-1796468305110-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-04",
       "source": "OpenAI",
       "tier": "Primary",
@@ -2096,79 +2170,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "HireWatch: Legal Compliance in Hiring LLMs",
-      "summary": "HireWatch evaluates LLMs for compliance with U.S. employment laws by using a 200-question legal bank, ensuring legal safety in hiring processes.",
-      "url": "https://arxiv.org/abs/2611.24970",
-      "flagged": "",
-      "id": "live-1795157288925-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "PRKV: Efficient KV Cache Eviction",
-      "summary": "PRKV introduces a training-free method for efficient KV cache eviction in long-context LLMs, improving memory usage and inference performance.",
-      "url": "https://arxiv.org/abs/2611.24969",
-      "flagged": "",
-      "id": "live-1795157288925-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "DSFlow: Neuro-Symbolic Data Agent",
-      "summary": "DSFlow combines LLM skills with deterministic guardrails for data workflows, enabling reliable and reproducible data science pipelines.",
-      "url": "https://arxiv.org/abs/2611.25111",
-      "flagged": "",
-      "id": "live-1795157288925-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "LLM Complexity",
-      "summary": "A paper explores computational complexity in LLM inference, challenging the analogy between token length and classical time complexity. This could reshape how efficiency is measured and optimized in LLM systems.",
-      "url": "https://arxiv.org/abs/2611.24943",
-      "flagged": "",
-      "id": "live-1795150912949-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "FinVeriQA",
-      "summary": "FinVeriQA introduces a multi-agent framework for financial QA, integrating routing, retrieval, and evidence verification. It addresses key challenges in financial LLM accuracy and reliability.",
-      "url": "https://arxiv.org/abs/2611.25071",
-      "flagged": "",
-      "id": "live-1795150912949-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796405873308,
+  "checkedAt": 1796468305120,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-05",
+      "source": "Ollama",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Ollama v0.40.22",
+      "summary": "Ollama improved rendering for Qwen4, optimized Inkling 2 Mini on Metal, and added persistent conversation caches. These updates enhance performance and user experience for developers using LLMs.",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "flagged": "",
+      "id": "live-1796500468514-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-05",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2154,25 +2168,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "MedChemBench for Drug Discovery",
-      "summary": "OpenAI introduces MedChemBench, a benchmark evaluating AI models' ability to interpret molecular structures and select compounds in early drug discovery. This improves the practical application of AI in pharmaceutical research.",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "flagged": "",
-      "id": "live-1795205241393-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796468305120,
+  "checkedAt": 1796500468527,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

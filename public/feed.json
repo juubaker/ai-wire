@@ -2,6 +2,34 @@
   "items": [
     {
       "date": "2026-12-07",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning",
+      "summary": "FedRACE-P is a personalized FL framework that combines exposure-weighted tail risk and risk-aware aggregation for credit risk modeling under heterogeneous bank portfolios.",
+      "url": "https://arxiv.org/abs/2612.06331",
+      "flagged": "",
+      "id": "live-1796670841479-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing",
+      "summary": "CORE-DRAFT is a framework for optimizing draft length in batched speculative decoding to balance cost and reward in large language model inference.",
+      "url": "https://arxiv.org/abs/2612.06332",
+      "flagged": "",
+      "id": "live-1796670841479-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-07",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2141,37 +2169,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Watch Where You Linearize",
-      "summary": "New method predicts model-merging interference using directional derivatives for efficient coefficient search.",
-      "url": "https://arxiv.org/abs/2611.25000",
-      "flagged": "",
-      "id": "live-1795299707303-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Density Feedback Control",
-      "summary": "DFC improves transferability of adversarial attacks by dynamically adjusting sparsity coefficients.",
-      "url": "https://arxiv.org/abs/2611.25001",
-      "flagged": "",
-      "id": "live-1795299707303-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796627974857,
+  "checkedAt": 1796670841483,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

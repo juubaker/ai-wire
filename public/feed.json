@@ -2,6 +2,23 @@
   "items": [
     {
       "date": "2026-12-05",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Joint statement on cryptography",
+      "summary": "OpenAI and Anthropic highlight vulnerabilities in current cryptography and advocate for faster adoption of NIST's post-quantum standards, which are secure against quantum threats.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "flagged": "",
+      "id": "live-1796613363844-0",
+      "type": "API & tooling",
+      "models": [
+        "claude",
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-05",
       "source": "Ollama",
       "tier": "Primary",
       "section": "product",
@@ -2154,23 +2171,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Welcome Inkling 2 Mini",
-      "summary": "Hugging Face announced Inkling 2 Mini, a cutting-edge model for local setups with improved performance and efficiency.",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "flagged": "no",
-      "id": "live-1795294231120-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796500468527,
+  "checkedAt": 1796613363862,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

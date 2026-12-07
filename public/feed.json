@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-07",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Workflow SDK adds durable rate limits",
+      "summary": "The Workflow SDK now includes experimental_rateLimit(), allowing control over API and model provider calls to prevent rate limit exhaustion across project environments.",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "flagged": "",
+      "id": "live-1796674589615-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-07",
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
@@ -2155,23 +2169,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Temporal Extrapolation of Seismic Wave Propagation",
-      "summary": "A neural operator framework for predicting seismic velocity fields beyond training data, enhancing temporal prediction in layered media.",
-      "url": "https://arxiv.org/abs/2611.25130",
-      "flagged": "",
-      "id": "live-1795312941740-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796670841483,
+  "checkedAt": 1796674589622,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

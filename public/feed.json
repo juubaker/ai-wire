@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-07",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "AI Evaluation Intensive Course with Kaggle",
+      "summary": "Google and Kaggle launch a 5-Day AI Evaluation Intensive course, offering developers tools to assess and improve model performance.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "flagged": "",
+      "id": "live-1796682384355-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-07",
       "source": "Vercel",
       "tier": "Primary",
       "section": "product",
@@ -2155,23 +2171,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Auditing Learned Dynamics in Weather Models",
-      "summary": "Research explores whether AI weather models rely on physical semantics for reliable forecasts, with implications for high-assurance systems.",
-      "url": "https://arxiv.org/abs/2611.25119",
-      "flagged": "",
-      "id": "live-1795312941740-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796674589622,
+  "checkedAt": 1796682384369,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

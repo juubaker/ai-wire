@@ -2,6 +2,84 @@
   "items": [
     {
       "date": "2026-12-08",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Millennium expands access to OpenAI models",
+      "summary": "OpenAI engineers will continue working with investment firm’s teams under a multiyear agreement.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "flagged": "",
+      "id": "live-1796753658991-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Nano Banana 3 for image editing",
+      "summary": "Google Search now lets users create and edit images with precise step-by-step control and transparent backgrounds.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "flagged": "",
+      "id": "live-1796753658991-1",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Google DeepMind",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Nano Banana 3 for creative image control",
+      "summary": "Nano Banana 3 provides users with precise creative control over image generation and editing.",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "flagged": "",
+      "id": "live-1796753658991-2",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Muse Ember 1.1 available on AI Gateway",
+      "summary": "Meta's Muse Ember 1.1 is now free to use on AI Gateway for coding and agent workflows.",
+      "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "flagged": "",
+      "id": "live-1796753658991-3",
+      "type": "API & tooling",
+      "models": [
+        "muse"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "DECAL for multi-modal image evaluation",
+      "summary": "DECAL provides a theoretical framework for evaluating alignment between generated images and prompts in multi-modal models.",
+      "url": "https://arxiv.org/abs/2612.07999",
+      "flagged": "",
+      "id": "live-1796753658991-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
       "source": "arXiv cs.AI",
       "tier": "Primary",
       "section": "innovation",
@@ -2099,79 +2177,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Depth-Linked Residual Tokens for Multimodal Retrieval",
-      "summary": "Depth-Linked Residual Tokens (DepThink) enable efficient multimodal retrieval and generation by linking token depth with residual information, reducing latency in parallel processing.",
-      "url": "https://arxiv.org/abs/2611.26752",
-      "flagged": "",
-      "id": "live-1795419685441-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "SkillPrivus: Privacy Audit for Agent Skills",
-      "summary": "SkillPrivus offers a static audit framework for agent skills, analyzing code and instructions without execution. This helps developers identify privacy risks before deployment, improving security in LLM systems.",
-      "url": "https://arxiv.org/abs/2611.26747",
-      "flagged": "",
-      "id": "live-1795413419010-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Search-Native Pretraining for LLMs",
-      "summary": "This paper introduces Search-Native Pretraining, enabling models to learn search capabilities during pretraining. This could reduce reliance on post-training search integration, improving efficiency in LLM development.",
-      "url": "https://arxiv.org/abs/2611.26809",
-      "flagged": "",
-      "id": "live-1795413419010-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "TOUMAII: Tool-Calling Preference Dataset",
-      "summary": "TOUMAII provides a dataset and generator for tool-calling preferences, aiding in training models to interact effectively with external tools. This supports better agent systems for complex tasks.",
-      "url": "https://arxiv.org/abs/2611.26722",
-      "flagged": "",
-      "id": "live-1795413419010-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "ChatAtom: Multi-Agent LLM for MD Simulation",
-      "summary": "ChatAtom automates molecular dynamics simulations and visualization through a multi-agent system, enabling users to request complex workflows without scripting. This streamlines materials science research.",
-      "url": "https://arxiv.org/abs/2611.26782",
-      "flagged": "",
-      "id": "live-1795413419010-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796713154543,
+  "checkedAt": 1796753659000,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

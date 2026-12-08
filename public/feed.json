@@ -5,6 +5,34 @@
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
+      "title": "ZIGAT-MAE for crime-risk forecasting",
+      "summary": "ZIGAT-MAE is a context-conditioned graph attention network that forecasts spatio-temporal urban crime risk using masked autoencoders. This model addresses zero-inflated data and heterogeneous urban features, offering new approaches for predictive policing.",
+      "url": "https://arxiv.org/abs/2612.07993",
+      "flagged": "",
+      "id": "live-1796772823491-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "LAGEN: Vision-Language Agents Latency Awareness",
+      "summary": "LAGEN investigates how vision-language agents handle latency in real-time environments, providing insights into optimizing inference speed and deployment strategies for interactive systems.",
+      "url": "https://arxiv.org/abs/2612.08038",
+      "flagged": "",
+      "id": "live-1796772823491-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
       "title": "Adaptive Curriculum Learning for RL Fine-Tuning",
       "summary": "Adaptive curriculum learning with difficulty-based entropy regularization enhances reinforcement learning fine-tuning of large language models, improving efficiency and performance on complex tasks.",
       "url": "https://arxiv.org/abs/2612.08005",
@@ -2149,37 +2177,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Digital Knockoffs for Agent Calibration",
-      "summary": "This paper proposes a method to calibrate agents to multidimensional trait profiles using activation steering, enabling precise control over agent behavior in social simulations.",
-      "url": "https://arxiv.org/abs/2611.28482",
-      "flagged": "",
-      "id": "live-1795513996475-5",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "AI Gateway Supports Extraction Models",
-      "summary": "Vercel now supports extraction models on AI Gateway, which can pull specific details from text, images, and PDFs. This improves data processing efficiency for tasks like invoice and contract handling.",
-      "url": "https://vercel.com/changelog/ai-gateway-now-supports-extraction-models",
-      "flagged": "",
-      "id": "live-1795485790278-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796765454295,
+  "checkedAt": 1796772823501,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

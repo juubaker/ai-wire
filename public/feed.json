@@ -5,6 +5,36 @@
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
+      "title": "Perplexity Uses Codex and Daybreak",
+      "summary": "Perplexity integrates Codex and Daybreak for secure AI search and complex task completion. This expands the use cases for these models in enterprise applications.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "flagged": "",
+      "id": "live-1796757684852-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "TraceGate for Local Agents",
+      "summary": "TraceGate offers a trace substrate and evaluation protocol for local agents, enabling cross-runtime trace normalization and layered quality gates for better process checks and reusability.",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "flagged": "",
+      "id": "live-1796757684852-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
       "title": "Millennium expands access to OpenAI models",
       "summary": "OpenAI engineers will continue working with investment firm’s teams under a multiyear agreement.",
       "url": "https://openai.com/index/millennium-expands-openai-access",
@@ -2145,41 +2175,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "Anthropic SDK",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Anthropic SDK v1.13.0",
-      "summary": "The Anthropic SDK now includes error codes for Message Batches, External Storage, and webhook events for storage failures. It also deprecates Claude Opus 4.5, affecting model usage and deployment.",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0",
-      "flagged": "no",
-      "id": "live-1795462267586-1",
-      "type": "API & tooling",
-      "models": [
-        "claude"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "OpenAI Python SDK",
-      "tier": "Primary",
-      "section": "product",
-      "title": "OpenAI Python SDK v3.58.0",
-      "summary": "The OpenAI Python SDK now allows setting and reading agent session spending limits, improving control over resource usage in AI applications.",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
-      "flagged": "no",
-      "id": "live-1795462267586-2",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796753659000,
+  "checkedAt": 1796757684862,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

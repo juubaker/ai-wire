@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-08",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Gemini Nano Banana 3 on AI Gateway",
+      "summary": "Gemini Nano Banana 3 is now available on AI Gateway, allowing users to generate and edit images with up to 4K resolution and transparent backgrounds.",
+      "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1796761770074-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2161,23 +2177,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Audited ZDR on AI Gateway",
-      "summary": "Vercel introduces Audited ZDR to ensure zero data retention for AI Gateway providers, offering external verification for sensitive data processing. This enhances trust and compliance for businesses using inference providers.",
-      "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
-      "flagged": "no",
-      "id": "live-1795462267586-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796757684862,
+  "checkedAt": 1796761770083,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

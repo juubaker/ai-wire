@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "date": "2026-12-08",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "summary": "A paper shows that implicit preference updates in personalized LLM agents depend on the interaction system rather than the model alone. This highlights challenges in maintaining alignment over time.",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "flagged": "",
+      "id": "live-1796713154536-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text",
+      "summary": "TRACE-Bench is introduced as an end-to-end benchmark for causal effect estimation using text-based covariates, addressing challenges in population shifts and causal mechanisms.",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "flagged": "",
+      "id": "live-1796713154536-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Nomi-Mem: Sparse-Dense Memory Self-Organization for LLM Agents",
+      "summary": "Nomi-Mem is a memory framework inspired by hippocampus-neocortex interactions, enabling better associative memory organization and retrieval for LLM agents.",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "flagged": "",
+      "id": "live-1796713154536-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-07",
       "source": "Google AI",
       "tier": "Primary",
@@ -2127,53 +2169,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "FedTether: Robust Federated Learning",
-      "summary": "FedTether improves federated learning by reweighting client updates based on deviation from a coordinatewise mean, enhancing robustness against poisoned data without sacrificing accuracy.",
-      "url": "https://arxiv.org/abs/2611.26731",
-      "flagged": "",
-      "id": "live-1795413419010-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-22",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Perplexity and Intelligence",
-      "summary": "OpenAI explores perplexity as a metric for evaluating AI model progress, offering developers a potential shared approach to assessing emerging capabilities.",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "flagged": "",
-      "id": "live-1795409643864-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Long-Range Video Presentation Attack Detection",
-      "summary": "A new benchmark for video-based PAD systems across multiple distances and sensor types, improving real-world readiness for face recognition systems.",
-      "url": "https://arxiv.org/abs/2611.25108",
-      "flagged": "",
-      "id": "live-1795312941740-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796682384369,
+  "checkedAt": 1796713154543,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-08",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Adaptive Curriculum Learning for RL Fine-Tuning",
+      "summary": "Adaptive curriculum learning with difficulty-based entropy regularization enhances reinforcement learning fine-tuning of large language models, improving efficiency and performance on complex tasks.",
+      "url": "https://arxiv.org/abs/2612.08005",
+      "flagged": "",
+      "id": "live-1796765454287-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-08",
       "source": "Vercel",
       "tier": "Primary",
       "section": "product",
@@ -2163,23 +2177,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-23",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Choose AI Gateway Providers by Headquarters Country",
-      "summary": "Vercel allows users to select AI Gateway providers based on their headquarters location, enabling compliance with regional data regulations and procurement rules.",
-      "url": "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
-      "flagged": "",
-      "id": "live-1795485790278-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796761770083,
+  "checkedAt": 1796765454295,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

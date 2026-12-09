@@ -2,6 +2,48 @@
   "items": [
     {
       "date": "2026-12-09",
+      "source": "Cloudflare",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Open-sourcing the new security-audit skill",
+      "summary": "New security-audit skill finds bugs missed by other tools, runs on any frontier model, and is built from real-world bug data.",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "flagged": "",
+      "id": "live-1796850062191-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "The State of Production AI in 2026",
+      "summary": "AI Gateway Production Index shows two primary races: one for most capable model, one for highest-volume workloads, with open-weight models leading in volume.",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "flagged": "",
+      "id": "live-1796850062191-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "PESCO-RSI: Constitutional Multi-Order Recursive Self-Improvement",
+      "summary": "PESCO-RSI introduces a constitutional framework for recursive self-improvement in agents, separating immutable verification kernels from mutable components.",
+      "url": "https://arxiv.org/abs/2612.11856",
+      "flagged": "",
+      "id": "live-1796850062191-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-09",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2137,51 +2179,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "RefineKV: Query-Adaptive KV Cache Compression",
-      "summary": "Improves long-context decoding by compressing KV caches based on query-specific attention-error bounds, reducing memory usage and improving throughput.",
-      "url": "https://arxiv.org/abs/2611.28171",
-      "flagged": "",
-      "id": "live-1795517674954-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Language Model Harnesses as Compositional Generalizers",
-      "summary": "Proposes training neurosymbolic LM harnesses to externalize context, enabling compositional generalization and better return on compute for long-horizon tasks.",
-      "url": "https://arxiv.org/abs/2611.28298",
-      "flagged": "",
-      "id": "live-1795517674954-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "GERF: Token-Efficient Multimodal Retrieval Framework",
-      "summary": "A new framework for schema-guided scientific information extraction that improves efficiency by using token-efficient multimodal retrieval.",
-      "url": "https://arxiv.org/abs/2611.28295",
-      "flagged": "",
-      "id": "live-1795517674954-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796836944345,
+  "checkedAt": 1796850062202,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

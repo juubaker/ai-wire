@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels",
+      "summary": "Darwinian Training estimates each sample's fitness from its training history, continuously adapting its contribution to the loss, improving robustness to noisy labels without needing clean validation data.",
+      "url": "https://arxiv.org/abs/2612.13761",
+      "flagged": "",
+      "id": "live-1796937084047-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
       "source": "Google AI",
       "tier": "Primary",
       "section": "product",
@@ -2169,23 +2183,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "INCLUDE-2.0: Multilingual Evaluation Benchmark",
-      "summary": "INCLUDE-2.0 covers 91 languages and 127 language-country pairs, offering a more region-aware and comprehensive benchmark for multilingual models.",
-      "url": "https://arxiv.org/abs/2611.31255",
-      "flagged": "",
-      "id": "live-1795595347970-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796932934940,
+  "checkedAt": 1796937084059,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

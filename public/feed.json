@@ -2,6 +2,70 @@
   "items": [
     {
       "date": "2026-12-10",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "SynthID Detector Update",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API, improving content authenticity verification for developers.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "flagged": "",
+      "id": "live-1796932934923-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Playground Expansion",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages, enabling broader accessibility for building and sharing browser games without coding.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "flagged": "",
+      "id": "live-1796932934923-1",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Search Live Visual Responses",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations, enhancing user interaction with Gemini 4 models.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "flagged": "",
+      "id": "live-1796932934923-2",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Google DeepMind",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "AlphaFold Kinome Mapping",
+      "summary": "AlphaFold Kinome maps how cells send signals across six species using 3D protein structures, advancing biological research and drug discovery.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "flagged": "",
+      "id": "live-1796932934923-3",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
       "source": "Hugging Face",
       "tier": "Primary",
       "section": "product",
@@ -2119,67 +2183,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "RECAP: Context Compaction for Long-Horizon Agents",
-      "summary": "RECAP enables LLM agents to handle long tasks within limited context by replacing interaction histories with compressed summaries, improving efficiency.",
-      "url": "https://arxiv.org/abs/2611.31258",
-      "flagged": "",
-      "id": "live-1795595347970-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "arXiv",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Contrastive On-Policy Distillation for Agents",
-      "summary": "A new distillation method contrasts strong and weak teacher models to improve student performance, offering better token efficiency and reasoning capabilities for agentic tasks.",
-      "url": "https://arxiv.org/abs/2611.28359",
-      "flagged": "",
-      "id": "live-1795571312526-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "GPT-6 Models Demonstrate Protein-Design Capabilities",
-      "summary": "OpenAI's GPT-6 models now design protein structures and sequences using reasoning and code, with lab tests showing binding across five targets. This expands their utility in biotech and drug discovery applications.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "flagged": "",
-      "id": "live-1795563586074-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Agents Can Manage AI Gateway via Vercel MCP",
-      "summary": "Vercel now allows agents to manage AI Gateway through Vercel MCP, enabling features like virtual model creation, routing rules, and budget setting. This enhances agent orchestration and control over AI resources.",
-      "url": "https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp",
-      "flagged": "",
-      "id": "live-1795563586074-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796918691122,
+  "checkedAt": 1796932934940,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

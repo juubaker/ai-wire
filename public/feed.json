@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "Hugging Face's Phonon TTS now supports 15 languages, expanding multilingual text-to-speech capabilities for developers.",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "flagged": "",
+      "id": "live-1796918691090-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "tier": "Primary",
+      "section": "product",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition",
+      "summary": "Hugging Face introduces QVAC TranscribePsy2, a multilingual speech recognition model with improved accuracy across phone and GPU platforms.",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "flagged": "",
+      "id": "live-1796918691090-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization",
+      "summary": "FineSum is a compact 8B-parameter LLM trained for enterprise issue summarization and knowledge base retrieval, using distillation from a LLaMA-3.3-70B-Instruct teacher.",
+      "url": "https://arxiv.org/abs/2612.13750",
+      "flagged": "",
+      "id": "live-1796918691090-2",
+      "type": "API & tooling",
+      "models": [
+        "llama"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "summary": "Myla is a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference, optimizing hardware utilization.",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "flagged": "",
+      "id": "live-1796918691090-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding",
+      "summary": "ELIAS introduces adaptive speculative decoding for efficient LLM inference in the collaborative edge-cloud continuum, improving response quality and efficiency.",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "flagged": "",
+      "id": "live-1796918691090-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Cloudflare",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Cloud Workload Security: Policy Check Before Cloud Changes",
+      "summary": "Cloudflare introduces Cloud Workload Security, a tool that prevents risky cloud API calls before they take effect, enhancing infrastructure security.",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "flagged": "",
+      "id": "live-1796918691090-5",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-09",
       "source": "Cloudflare",
       "tier": "Primary",
@@ -2091,97 +2177,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "iFood scales coding agents",
-      "summary": "OpenAI shares how iFood scales coding agents across 15,000 repositories, offering insights into large-scale agent deployment.",
-      "url": "https://openai.com/index/ifood",
-      "flagged": "",
-      "id": "live-1795547922196-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Gemini powers Golden State operations",
-      "summary": "Google Gemini partners with Golden State to enhance fan experiences and business operations for the Warriors, Valkyries, and Chase Center.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "flagged": "",
-      "id": "live-1795547922196-1",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Inkling 2 Mini on AI Gateway",
-      "summary": "A small multimodal reasoning model now available on AI Gateway, optimized for agentic coding and knowledge work. Offers 1M-token context window and efficient reasoning.",
-      "url": "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
-      "flagged": "",
-      "id": "live-1795544078608-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Grammar-as-a-Draft",
-      "summary": "New method integrates grammar constraints into speculative decoding, reducing invalid token proposals and improving structured output generation.",
-      "url": "https://arxiv.org/abs/2611.28349",
-      "flagged": "",
-      "id": "live-1795544078608-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "FinEvo: Recursive Self-Improvement for Financial Modeling",
-      "summary": "FinEvo introduces a self-evolution framework that integrates autonomous experience construction with financial modeling capabilities, enabling models to improve their own performance over time.",
-      "url": "https://arxiv.org/abs/2611.28239",
-      "flagged": "",
-      "id": "live-1795533898453-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-24",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "AutoPILOT: Visual Agent Harness",
-      "summary": "Enables real-time gameplay by allowing models to send primitive actions and start operations during each call, improving agent responsiveness.",
-      "url": "https://arxiv.org/abs/2611.28202",
-      "flagged": "",
-      "id": "live-1795517674954-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796850062202,
+  "checkedAt": 1796918691122,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

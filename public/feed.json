@@ -5,6 +5,54 @@
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
+      "title": "GPT-6.3 Astra Released",
+      "summary": "OpenAI released GPT-6.3 Astra, a new flagship model for complex tasks. It improves on previous Astra models with better long-project follow-through and fewer unnecessary refusals.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "flagged": "",
+      "id": "live-1797020610940-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "GPT-6.3 Astra on AI Gateway",
+      "summary": "Vercel now offers GPT-6.3 Astra on its AI Gateway, enhancing developer tools for coding, engineering, and professional work with improved frontend design and code migration capabilities.",
+      "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797020610940-1",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "OpenAI Python SDK",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Python SDK v3.67.0",
+      "summary": "The OpenAI Python SDK v3.67.0 includes new features like GPT-6.3 Astra support, audio inputs, and healthcare models, enhancing developer integration with OpenAI APIs.",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+      "flagged": "",
+      "id": "live-1797020610940-2",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
       "title": "Mozilla Uses GPT-6 Cyber for Firefox Security",
       "summary": "Mozilla found 146 Firefox bugs using GPT-6 Cyber, showing its effectiveness in security testing. Engineers review findings before fixing them.",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -2145,51 +2193,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Dynamic Reasoning in Detection & Response",
-      "summary": "An empirical study evaluates LLM triage, reinforcement tuning, and adversarial evasion in next-gen detection pipelines.",
-      "url": "https://arxiv.org/abs/2611.33470",
-      "flagged": "",
-      "id": "live-1795679271888-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "Cloudflare",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Search for Agents",
-      "summary": "Cloudflare introduces a search feature for AI agents, enabling automatic content indexing and a discoverable search API, enhancing agent utility and accessibility.",
-      "url": "https://blog.cloudflare.com/search-for-agents/",
-      "flagged": "",
-      "id": "live-1795639718295-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Workflow is 10x Faster",
-      "summary": "Vercel's new execution engine reduces workflow latency and function time, significantly improving performance for durable AI agents and scalable deployments.",
-      "url": "https://vercel.com/changelog/workflows-speculative-execution",
-      "flagged": "",
-      "id": "live-1795639718295-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797016920059,
+  "checkedAt": 1797020610958,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

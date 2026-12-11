@@ -2,6 +2,52 @@
   "items": [
     {
       "date": "2026-12-11",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Mozilla Uses GPT-6 Cyber for Firefox Security",
+      "summary": "Mozilla found 146 Firefox bugs using GPT-6 Cyber, showing its effectiveness in security testing. Engineers review findings before fixing them.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "flagged": "",
+      "id": "live-1797016920045-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Cloudflare",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Open-Sourcing Infire Inference Engine",
+      "summary": "Cloudflare open-sources Infire, an inference engine in Rust with RDMA support, achieving 44% faster prefill than SGLang on Kimi K2.7 Code.",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "flagged": "",
+      "id": "live-1797016920045-1",
+      "type": "API & tooling",
+      "models": [
+        "kimi"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "In-Context Tool Registries Improve LLM Reliability",
+      "summary": "Putting full tool registries in context improves tool calling accuracy, reducing false refusals in drug discovery agents.",
+      "url": "https://arxiv.org/abs/2612.15508",
+      "flagged": "",
+      "id": "live-1797016920045-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-11",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2141,51 +2187,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "RegioZH: Regional Chinese Varieties Benchmark",
-      "summary": "RegioZH introduces a 2,607-item benchmark for regional lexical reasoning across Chinese dialects, highlighting disparities in LLM performance between regions like Taiwan and Singapore.",
-      "url": "https://arxiv.org/abs/2611.31262",
-      "flagged": "",
-      "id": "live-1795633905885-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Taxi: Agent Debugging and Monitoring System",
-      "summary": "Taxi is a system for debugging, clustering, and monitoring agents at scale, providing full SQL access for engineers to analyze agent behavior and performance.",
-      "url": "https://arxiv.org/abs/2611.31457",
-      "flagged": "",
-      "id": "live-1795633905885-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-25",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "SpatialCraft: Procedural Intelligence for Spatial Reasoning Agents",
-      "summary": "SpatialCraft enables spatial reasoning agents to improve orchestration from their interaction history, reducing repetitive mistakes in tool usage across tasks.",
-      "url": "https://arxiv.org/abs/2611.31475",
-      "flagged": "",
-      "id": "live-1795633905885-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1796972038802,
+  "checkedAt": 1797016920059,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

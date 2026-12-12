@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "date": "2026-12-12",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "OpenAI Python SDK v3.68.0",
+      "summary": "OpenAI released SDK v3.68.0 with support for agent session expiration, improving reliability in long-running interactions.",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+      "flagged": "",
+      "id": "live-1797059503236-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-11",
       "source": "OpenAI",
       "tier": "Primary",
@@ -2179,23 +2195,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Certify What You Plant: Proof Depth Analysis",
-      "summary": "This paper measures the actual proof depth required by problems versus stated depth, improving reasoning data quality.",
-      "url": "https://arxiv.org/abs/2611.33303",
-      "flagged": "",
-      "id": "live-1795679271888-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797020610958,
+  "checkedAt": 1797059503246,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

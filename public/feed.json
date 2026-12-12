@@ -2,6 +2,48 @@
   "items": [
     {
       "date": "2026-12-12",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "summary": "New algorithms for multi-objective Boolean optimization leverage preference guidance to handle large solution spaces efficiently.",
+      "url": "https://arxiv.org/abs/2612.15677",
+      "flagged": "",
+      "id": "live-1797063157922-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-12",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "summary": "This work proposes architectural-level co-design for agent harnesses and models, enabling dynamic sub-model programming for better performance.",
+      "url": "https://arxiv.org/abs/2612.15697",
+      "flagged": "",
+      "id": "live-1797063157922-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-12",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "summary": "A report by AI100 outlines the mainstream adoption of generative AI and its societal impact, highlighting key challenges and opportunities.",
+      "url": "https://arxiv.org/abs/2612.15820",
+      "flagged": "",
+      "id": "live-1797063157922-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-12",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2153,51 +2195,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "MGMem: Efficient Agent Memory Framework",
-      "summary": "MGMem offers a deterministic, provenance-preserving memory framework for long-horizon agents, addressing issues with generative rewriting and inconsistency.",
-      "url": "https://arxiv.org/abs/2611.33174",
-      "flagged": "",
-      "id": "live-1795679271888-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Constraint-Aware Test-Time Scoring",
-      "summary": "A new scoring framework combines hard checks with softer ones to improve candidate selection for LLM and VLM outputs.",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "flagged": "",
-      "id": "live-1795679271888-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "AutoformBench: Formalization Benchmark",
-      "summary": "AutoformBench evaluates AI systems on Lean formalization tasks, emphasizing the need for intermediate lemmas and definitions.",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "flagged": "",
-      "id": "live-1795679271888-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797059503246,
+  "checkedAt": 1797063157932,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

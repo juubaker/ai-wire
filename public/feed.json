@@ -2,6 +2,50 @@
   "items": [
     {
       "date": "2026-12-14",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "DeepSeek V4.1 Flash 1214 on AI Gateway",
+      "summary": "Vercel now offers DeepSeek V4.1 Flash 1214, which improves agentic capabilities and task completion speed for long-horizon tasks. This update enhances efficiency for developers building complex LLM-based systems.",
+      "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797274415780-0",
+      "type": "API & tooling",
+      "models": [
+        "deepseek"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Cloudflare",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Programmable Flow Protection GA",
+      "summary": "Cloudflare now offers Programmable Flow Protection for Magic Transit, allowing custom UDP traffic filtering with C programs. This improves network security and control for developers using Cloudflare's infrastructure.",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "flagged": "",
+      "id": "live-1797274415780-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Proof-carrying Hypothesis Testing",
+      "summary": "A new framework for certifying statistical inference by AI, enabling developers to validate hypothesis tests with machine learning models while ensuring correctness and transparency.",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "flagged": "",
+      "id": "live-1797274415780-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
       "source": "arXiv cs.AI",
       "tier": "Primary",
       "section": "innovation",
@@ -2149,51 +2193,9 @@
         "llama"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-27",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Trainium3 Video Generation",
-      "summary": "Hugging Face introduces Trainium3 with LTX-2.5, enabling video generation capabilities. This expands the range of applications for LLM-based systems in multimedia tasks.",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "flagged": "",
-      "id": "live-1795845112961-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-27",
-      "source": "Ollama",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Ollama v0.40.19 Release",
-      "summary": "Ollama updates its framework with performance improvements and enhanced memory management for better efficiency in running LLMs.",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-      "flagged": "",
-      "id": "live-1795845112961-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-27",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Context Scaling",
-      "summary": "A new approach to reduce context mismatch in AI systems by managing training, decision-time, and context-infrastructure budgets. This changes how models are scaled and integrated into real-world systems.",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "flagged": "no",
-      "id": "live-1795761463434-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797235647679,
+  "checkedAt": 1797274415788,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

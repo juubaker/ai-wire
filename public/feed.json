@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "date": "2026-12-14",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "FitKV: Fitting the KV Cache Budget to Each Input for Long Context Inference",
+      "summary": "FitKV dynamically adjusts the KV cache budget per input, improving efficiency for long context inference without training. This helps reduce memory usage while maintaining performance for tasks requiring extended context.",
+      "url": "https://arxiv.org/abs/2612.17470",
+      "flagged": "",
+      "id": "live-1797229468462-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+      "summary": "Millrace introduces a streaming system for speculative decoding, optimizing training efficiency by reducing the need to store all features for large token counts. This improves scalability for large models.",
+      "url": "https://arxiv.org/abs/2612.17468",
+      "flagged": "",
+      "id": "live-1797229468462-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation",
+      "summary": "SynthDocQA generates synthetic PDF benchmarks on-the-fly, addressing the limitations of static benchmarks by providing infinite ground truth for enterprise document understanding tasks.",
+      "url": "https://arxiv.org/abs/2612.17476",
+      "flagged": "",
+      "id": "live-1797229468462-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Selective Tool-Context Calibration for MCP Agents",
+      "summary": "Selective tool-context calibration improves accuracy for small LLMs by statistically validating tool choices without training, reducing the cost of full-pool prompting in MCP agent deployments.",
+      "url": "https://arxiv.org/abs/2612.17474",
+      "flagged": "",
+      "id": "live-1797229468462-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-12",
       "source": "arXiv cs.AI",
       "tier": "Primary",
@@ -2137,67 +2193,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "OpenAI Python SDK",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Python SDK v3.60.0",
-      "summary": "New features include spend alerts, response compaction, and improved session vault support for OpenAI APIs.",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
-      "flagged": "",
-      "id": "live-1795713202980-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Certify What You Plant",
-      "summary": "A method to predict the correctness of LLM answers without relying on confidence scores, enabling safer automated decisions.",
-      "url": "https://arxiv.org/abs/2611.33394",
-      "flagged": "",
-      "id": "live-1795683444268-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Partial Routing",
-      "summary": "A technique for delegating subtasks to cheaper models, improving resource efficiency in agentic workflows.",
-      "url": "https://arxiv.org/abs/2611.33402",
-      "flagged": "",
-      "id": "live-1795683444268-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-26",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "GI-ION for Geophysical Inversion",
-      "summary": "A geophysics-informed invertible operator network for Bayesian inversion, improving computational efficiency and physical consistency.",
-      "url": "https://arxiv.org/abs/2611.33178",
-      "flagged": "",
-      "id": "live-1795683444268-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797063157932,
+  "checkedAt": 1797229468475,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,34 @@
   "items": [
     {
       "date": "2026-12-14",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "summary": "LLMs are used to generate inspectable, executable trading strategies with external context and code-execution tools for verification.",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "flagged": "no",
+      "id": "live-1797235647669-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "FedLatMix: Budgeted Latent Mixing for One-Shot Federated Learning",
+      "summary": "FedLatMix combines latent mixing with knowledge distillation to enable efficient one-shot federated learning with reduced communication overhead.",
+      "url": "https://arxiv.org/abs/2612.17569",
+      "flagged": "no",
+      "id": "live-1797235647669-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2163,39 +2191,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-27",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "llama.cpp Benchmark Dashboard for AMD",
-      "summary": "Hugging Face introduces a benchmark dashboard for llama.cpp on AMD Ryzen and Radeon, providing performance insights for users running LLMs on these hardware platforms.",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "flagged": "no",
-      "id": "live-1795761463434-1",
-      "type": "API & tooling",
-      "models": [
-        "llama"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-27",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Nemotron 3.5 Parse Enhancements",
-      "summary": "Hugging Face announces improvements to Nemotron 3.5, including open data, faster inference, and fine-tuning capabilities, expanding the model's utility for developers.",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "flagged": "no",
-      "id": "live-1795761463434-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797229468475,
+  "checkedAt": 1797235647679,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

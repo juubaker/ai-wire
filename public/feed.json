@@ -5,6 +5,52 @@
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
+      "title": "Skydive for Mac",
+      "summary": "Skydive allows ChatGPT to interact with a user's Mac in real time, enabling direct control through typed or voice instructions.",
+      "url": "https://openai.com/index/meet-skydive",
+      "flagged": "",
+      "id": "live-1797297319884-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Codex in Insurance Layer",
+      "summary": "Ollive AI uses Codex and the Decisions API to build an insurance layer for AI liability, flagging potential violations and testing fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "flagged": "",
+      "id": "live-1797297319884-1",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "DSALT for Sparse Attention",
+      "summary": "DSALT proposes dynamic sparse attention with landmark tokens to reduce overlap in dense attention without losing long-range context.",
+      "url": "https://arxiv.org/abs/2612.17467",
+      "flagged": "",
+      "id": "live-1797297319884-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
       "title": "Codex in Mobile Game Development",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -2151,53 +2197,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Calibration in LLMs: A New Framework",
-      "summary": "A paper introduces a framework for calibrating large language models, addressing issues like hallucination and homogenization. This helps developers build more reliable and accurate systems.",
-      "url": "https://arxiv.org/abs/2611.34956",
-      "flagged": "",
-      "id": "live-1796069158180-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "Mistral",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Mistral Multimodal Embed",
-      "summary": "Mistral introduces a 1.2B open-weight multimodal embedding model for image, video, and multilingual text tasks, offering fast and flexible deployment options for developers.",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "flagged": "",
-      "id": "live-1796063200783-0",
-      "type": "API & tooling",
-      "models": [
-        "mistral"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Granite Docling V2",
-      "summary": "Hugging Face launches Granite Docling V2, a compact vision-language model for end-to-end document conversion, improving efficiency and accuracy in data processing workflows.",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "flagged": "",
-      "id": "live-1796063200783-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797293195885,
+  "checkedAt": 1797297319896,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

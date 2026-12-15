@@ -2,6 +2,80 @@
   "items": [
     {
       "date": "2026-12-14",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Codex in Mobile Game Development",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "flagged": "",
+      "id": "live-1797293195872-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Codex in Design to Production",
+      "summary": "Isabella Wang uses Codex to take her designs all the way to production, from her first pull request to an animation that customers love.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "flagged": "",
+      "id": "live-1797293195872-1",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Builds Now Faster",
+      "summary": "Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99. Projects with larger build outputs see the biggest time savings.",
+      "url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+      "flagged": "",
+      "id": "live-1797293195872-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Position Bias in LLM Tool Selection",
+      "summary": "Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision.",
+      "url": "https://arxiv.org/abs/2612.17348",
+      "flagged": "",
+      "id": "live-1797293195872-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Quantization and Linguistic Capabilities",
+      "summary": "Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation.",
+      "url": "https://arxiv.org/abs/2612.17349",
+      "flagged": "",
+      "id": "live-1797293195872-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-14",
       "source": "Vercel",
       "tier": "Primary",
       "section": "product",
@@ -2121,81 +2195,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "CLI Firewall Management",
-      "summary": "Vercel CLI now allows agents to manage and inspect firewall configurations, offering structured output and customizable rulesets for better security control.",
-      "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-      "flagged": "",
-      "id": "live-1796063200783-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Calibration in LLMs",
-      "summary": "A paper argues for calibration as a key evaluation metric for LLMs, showing that various failures like hallucination and homogenization are manifestations of miscalibration.",
-      "url": "https://arxiv.org/abs/2611.35167",
-      "flagged": "omitted unless based on vendor benchmark",
-      "id": "live-1796063200783-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "TRIDENT Framework",
-      "summary": "TRIDENT is a secure agentic AI framework that protects against indirect prompt injection attacks by enforcing data-dependent replanning and strict control over external inputs.",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "flagged": "",
-      "id": "live-1796063200783-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "CED-MoE Framework",
-      "summary": "CED-MoE introduces a method for reversible service tiers in MoE models by deferring expert selection without renormalizing gate weights, improving efficiency and control.",
-      "url": "https://arxiv.org/abs/2611.34983",
-      "flagged": "",
-      "id": "live-1796063200783-5",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "Ollama",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Ollama v0.40.20 Release",
-      "summary": "Ollama released v0.40.20 with improvements to llama-server and other optimizations. This update enhances performance and reliability for developers using Llama models.",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
-      "flagged": "",
-      "id": "live-1795951017938-0",
-      "type": "API & tooling",
-      "models": [
-        "llama"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797274415788,
+  "checkedAt": 1797293195885,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

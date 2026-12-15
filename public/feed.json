@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "date": "2026-12-15",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "GPT-6 Cyber Dynamic Weird Machine Programming",
+      "summary": "OpenAI uses GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, revealing some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "flagged": "",
+      "id": "live-1797361041004-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Google Flow Agent Preview",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "flagged": "",
+      "id": "live-1797361041004-1",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Gemini 4 Accelerates Scientific Research",
+      "summary": "Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "flagged": "",
+      "id": "live-1797361041004-2",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Benchmark Dependence Collapses for Top-Performing LLMs",
+      "summary": "A study on 4,497 models shows benchmark pairs with high correlation show near-zero or reversed ranking agreement among top-performing models, highlighting flaws in current benchmarking approaches.",
+      "url": "https://arxiv.org/abs/2612.19047",
+      "flagged": "",
+      "id": "live-1797361041004-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Evaluation of Jailbreak Attacks on LLMs is Flawed",
+      "summary": "The paper reveals flaws in evaluating jailbreak attacks on LLMs, showing that popular datasets used in most studies are problematic and do not accurately reflect real-world scenarios.",
+      "url": "https://arxiv.org/abs/2612.19281",
+      "flagged": "",
+      "id": "live-1797361041004-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference",
+      "summary": "This paper derives a framework for understanding the cost and speed of serving large language models, providing insights into what API prices reveal about model size and performance.",
+      "url": "https://arxiv.org/abs/2612.19087",
+      "flagged": "",
+      "id": "live-1797361041004-5",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-14",
       "source": "OpenAI",
       "tier": "Primary",
@@ -2103,103 +2193,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Silicon Formalism: AI as Legal Decision-Maker",
-      "summary": "Silicon Formalism replicates a judicial experiment using GPT-5, testing how AI models handle legal disputes. This research expands the use of AI in legal frameworks and decision-making processes.",
-      "url": "https://arxiv.org/abs/2611.35183",
-      "flagged": "",
-      "id": "live-1796101438483-2",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "business",
-      "title": "People Must Remain in Control of the Future",
-      "summary": "OpenAI proposes shared AI safety standards to ensure human control as AI capabilities grow. This shapes the regulatory and ethical direction for AI development and deployment.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "flagged": "",
-      "id": "live-1796101438483-3",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Agents reshape software engineering",
-      "summary": "Google's Gemini 4 and autonomous agents are transforming software engineering practices, streamlining development processes and enhancing productivity.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "flagged": "",
-      "id": "live-1796072923702-0",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Step 5 on AI Gateway",
-      "summary": "Vercel makes Step 5 available on AI Gateway, enabling complex tasks like code writing and testing with fewer tokens and expanded context window.",
-      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
-      "flagged": "",
-      "id": "live-1796072923702-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "business",
-      "title": "Netomi unlocks agentic web for enterprise",
-      "summary": "OpenAI's Netomi enables enterprises to create personalized digital experiences using agentic systems. This helps engineers build more dynamic and customer-focused applications.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "flagged": "",
-      "id": "live-1796069158180-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-11-30",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "New model training control for Search Services History",
-      "summary": "Google allows users to opt out of AI training using their Search, Maps, and Shopping history, providing more control over data usage. This impacts how developers manage user data in their applications.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "flagged": "",
-      "id": "live-1796069158180-1",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797297319896,
+  "checkedAt": 1797361041018,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

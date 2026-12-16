@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "date": "2026-12-16",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "OpenAI Python SDK v3.71.0",
+      "summary": "New SDK version adds webhook management and clarifies API behavior for chat completions.",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+      "flagged": "",
+      "id": "live-1797409930217-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+      "summary": "New benchmark evaluates legal reasoning in real-world dispute scenarios using LLMs.",
+      "url": "https://arxiv.org/abs/2612.23283",
+      "flagged": "",
+      "id": "live-1797409930217-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+      "summary": "Research introduces methods to improve agent resilience to tool response failures.",
+      "url": "https://arxiv.org/abs/2612.23508",
+      "flagged": "",
+      "id": "live-1797409930217-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Deep Latent State Propagation for Autoregressive Transformers",
+      "summary": "New architecture improves efficiency in autoregressive Transformer models.",
+      "url": "https://arxiv.org/abs/2612.23076",
+      "flagged": "",
+      "id": "live-1797409930217-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-15",
       "source": "Google DeepMind",
       "tier": "Primary",
@@ -2141,65 +2199,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Undercurrent: Activation Probing for Live Inference",
-      "summary": "Undercurrent enables real-time activation probing in LLMs, detecting deception and toxicity during generation.",
-      "url": "https://arxiv.org/abs/2611.37983",
-      "flagged": "",
-      "id": "live-1796120014797-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Skill-Venus: Agent-Oriented Skill Search",
-      "summary": "Skill-Venus allows agents to dynamically acquire skills during task execution, improving adaptability and performance.",
-      "url": "https://arxiv.org/abs/2611.38132",
-      "flagged": "",
-      "id": "live-1796120014797-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Sparse Attention with Entropy-Triggered KV Refresh",
-      "summary": "This method reduces decoding cost in sparse attention by refreshing KV caches at high-entropy steps, improving accuracy.",
-      "url": "https://arxiv.org/abs/2611.38285",
-      "flagged": "",
-      "id": "live-1796120014797-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Contingency Planning with Latent World Models",
-      "summary": "CoLaP enables planners to handle irreversible outcomes by maintaining contingent plans based on latent world models.",
-      "url": "https://arxiv.org/abs/2611.38195",
-      "flagged": "",
-      "id": "live-1796120014797-5",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797397178780,
+  "checkedAt": 1797409930233,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

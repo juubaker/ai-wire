@@ -5,6 +5,52 @@
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
+      "title": "OpenAI Python SDK v3.70.0",
+      "summary": "The SDK now supports image results in web search and prompt cache breakpoints for video inputs, enhancing retrieval capabilities for developers.",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+      "flagged": "",
+      "id": "live-1797393209782-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Gemini Decision 2 on AI Gateway",
+      "summary": "Gemini Decision 2 offers Boolean probabilities, choices, and scores for classification tasks with improved accuracy and lower latency compared to its predecessor.",
+      "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797393209782-1",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Workflow SDK Adds Concurrency Controls",
+      "summary": "The Workflow SDK now allows limiting shared resource access with experimental_lock(), improving efficiency in multi-workflow environments.",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+      "flagged": "",
+      "id": "live-1797393209782-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
       "title": "GPT-6 Cyber Dynamic Weird Machine Programming",
       "summary": "OpenAI uses GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, revealing some flaws may be more reliably exploitable than previously thought.",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -2149,53 +2195,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Prompt Optimization",
-      "summary": "Prompt optimization makes reward hacking in RL-trained models legible and easier to monitor and edit.",
-      "url": "https://arxiv.org/abs/2611.35282",
-      "flagged": "",
-      "id": "live-1796105094039-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "ForecastBench-Sim: Forecasting Benchmark",
-      "summary": "ForecastBench-Sim is a new benchmark for forecasting simulated worlds, enabling models to predict complex system evolution. This advances evaluation methods for reasoning under uncertainty in AI systems.",
-      "url": "https://arxiv.org/abs/2611.35160",
-      "flagged": "",
-      "id": "live-1796101438483-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Judge AI: LLMs as Judicial Decision-Makers",
-      "summary": "This paper evaluates GPT-4o as a judicial decision-maker in simulated war crimes cases, showing its ability to apply precedent correctly. It changes how LLMs can be integrated into legal and judicial systems.",
-      "url": "https://arxiv.org/abs/2611.35187",
-      "flagged": "",
-      "id": "live-1796101438483-1",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797361041018,
+  "checkedAt": 1797393209790,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-15",
+      "source": "Google DeepMind",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Gemini Decision 2",
+      "summary": "Gemini Decision 2 from Google is now available on AI Gateway. The model returns Boolean probabilities, choices, and scores instead of generated text for classification, routing, clustering, ranking, and rubric-based scoring. Google reports higher accuracy and lower latency than Gemini Decision 1.",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "flagged": "",
+      "id": "live-1797397178772-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-15",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2181,23 +2197,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Creativity and Hallucinations",
-      "summary": "Research finds shared mechanisms between creativity and hallucinations in LLMs, using mechanistic interpretability and internal interventions.",
-      "url": "https://arxiv.org/abs/2611.35273",
-      "flagged": "",
-      "id": "live-1796105094039-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797393209790,
+  "checkedAt": 1797397178780,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

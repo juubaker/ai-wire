@@ -2,6 +2,34 @@
   "items": [
     {
       "date": "2026-12-17",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "summary": "RoVeRSI enables continuous self-improvement of AI agents using noisy feedback from data streams, offering scalable and adaptive learning without manual intervention. Critical for long-running agentic systems.",
+      "url": "https://arxiv.org/abs/2612.25282",
+      "flagged": "",
+      "id": "live-1797507360826-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+      "summary": "This paper benchmarks how agent memory systems handle context-dependent references, identifying issues with merging first/second person references. Key for improving memory accuracy in conversational agents.",
+      "url": "https://arxiv.org/abs/2612.25673",
+      "flagged": "",
+      "id": "live-1797507360826-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2165,37 +2193,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "SDVD Fine-Tuning with One Trainable Scale per Singular Value",
-      "summary": "SDVD adapts frozen models with minimal parameters, improving efficiency in fine-tuning large models for specific tasks.",
-      "url": "https://arxiv.org/abs/2612.00071",
-      "flagged": "",
-      "id": "live-1796195084001-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
-      "summary": "Native Compressed Attention reduces memory usage in LLMs without retraining, improving inference efficiency and scalability.",
-      "url": "https://arxiv.org/abs/2612.00550",
-      "flagged": "",
-      "id": "live-1796195084001-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797502308518,
+  "checkedAt": 1797507360833,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

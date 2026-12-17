@@ -2,6 +2,36 @@
   "items": [
     {
       "date": "2026-12-17",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "EmbeddingGemma for Biomedicine",
+      "summary": "Google AI introduces EmbeddingGemma, a model for private, multimodal search and classification across text, images, and single-cell data in biomedicine. This enhances research capabilities for developers working with diverse data types.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "flagged": "",
+      "id": "live-1797535438438-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Audited ZDR on AI Gateway",
+      "summary": "Vercel launches Audited ZDR, allowing users to route requests only to providers with published, independent zero data retention audits. This improves data privacy and compliance for developers using AI services.",
+      "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797535438438-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
       "source": "arXiv cs.AI",
       "tier": "Primary",
       "section": "innovation",
@@ -2165,37 +2195,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "SLED: Evaluating LLMs as Answerers and Judges",
-      "summary": "SLED provides a framework for systematically evaluating LLMs in legal QA tasks, focusing on answer quality, judge consistency, and alignment with human experts in low-resource domains.",
-      "url": "https://arxiv.org/abs/2612.00337",
-      "flagged": "",
-      "id": "live-1796206676050-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "AIDetx2: Lightweight and Explainable Detection of AI-Generated Text",
-      "summary": "AIDetx2 detects AI-generated text, attributing it to the model and localizing hybrid texts. This helps combat misinformation and ensures academic integrity.",
-      "url": "https://arxiv.org/abs/2612.00404",
-      "flagged": "",
-      "id": "live-1796195084001-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797507360833,
+  "checkedAt": 1797535438449,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

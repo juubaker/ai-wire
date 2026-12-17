@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-17",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Neural Posterior Inference by Bayesian-Informed Losses",
+      "summary": "A new deterministic deep learning framework uses Bayesian-Informed losses during training to perform neural posterior inference without requiring ground truth, enabling accurate uncertainty estimation in Bayesian inverse problems.",
+      "url": "https://arxiv.org/abs/2612.25367",
+      "flagged": "",
+      "id": "live-1797539128910-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
       "source": "Google AI",
       "tier": "Primary",
       "section": "product",
@@ -2181,23 +2195,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "PureLoRA+: Rethinking Joint Training for Multimodal Continual Instruction Tuning",
-      "summary": "PureLoRA+ outperforms joint training by learning task-specific adaptations separately and combining experts through soft routing.",
-      "url": "https://arxiv.org/abs/2612.00077",
-      "flagged": "",
-      "id": "live-1796218783739-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797535438449,
+  "checkedAt": 1797539128922,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,48 @@
   "items": [
     {
       "date": "2026-12-17",
+      "source": "Ollama",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Ollama v0.40.23",
+      "summary": "Ollama now supports NVIDIA's nemotron-3.5-decision and Cloudflare's clef-2 models locally, expanding its capabilities for decision-making tasks with multimodal input.",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "flagged": "",
+      "id": "live-1797498000004-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
+      "summary": "SkipStop enables models to self-supervise thinking duration without a verifier, improving efficiency by avoiding unnecessary computation in reasoning tasks.",
+      "url": "https://arxiv.org/abs/2612.25461",
+      "flagged": "",
+      "id": "live-1797498000004-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "summary": "AIDE is an autonomous multi-agent framework combining LLMs and vision-language models to optimize stretchable electronics design, integrating simulation and optimization for improved performance.",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "flagged": "",
+      "id": "live-1797498000004-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2149,55 +2191,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "OpenAI Python SDK v3.62.2",
-      "summary": "OpenAI released a new version of its Python SDK with support for websockets 17 in the realtime extra. This update improves the SDK's capabilities for real-time communication in LLM applications.",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
-      "flagged": "",
-      "id": "live-1796191399953-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-      "summary": "A new benchmark for evaluating text-to-image models on complex and long-text image generation tasks, covering 1,600 samples across 8 domains. This provides a more accurate assessment of model capabilities for real-world applications.",
-      "url": "https://arxiv.org/abs/2611.38066",
-      "flagged": "",
-      "id": "live-1796191399953-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-01",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "GLM 5.4 now available on AI Gateway",
-      "summary": "Vercel now offers GLM 5.4, a new flagship model from Z.ai for coding and agentic work, built on a Loop Transformer architecture. This expands the capabilities of AI Gateway for developers and researchers.",
-      "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
-      "flagged": "",
-      "id": "live-1796191399953-2",
-      "type": "API & tooling",
-      "models": [
-        "glm"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797492290428,
+  "checkedAt": 1797498000021,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

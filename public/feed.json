@@ -2,6 +2,50 @@
   "items": [
     {
       "date": "2026-12-17",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "PerfectTed Uses ChatGPT and Codex",
+      "summary": "OpenAI's PerfectTed case study shows how businesses use ChatGPT and Codex to automate workflows and scale globally.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "flagged": "",
+      "id": "live-1797502308498-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "CulTURLU Dataset for Turkish Culture",
+      "summary": "CulTURLU-Corpus provides a dataset for training models with strong knowledge of Turkish culture while preserving general language skills.",
+      "url": "https://arxiv.org/abs/2612.25428",
+      "flagged": "",
+      "id": "live-1797502308498-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Auditing NER System Recall",
+      "summary": "A new method using capture-recapture data improves recall measurement for named entity recognition systems on unlabeled corpora.",
+      "url": "https://arxiv.org/abs/2612.25443",
+      "flagged": "",
+      "id": "live-1797502308498-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
       "source": "Ollama",
       "tier": "Primary",
       "section": "product",
@@ -2149,51 +2193,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
-      "summary": "This paper audits how LLM defenses against attacks are evaluated, highlighting inconsistencies in measurement and reporting practices.",
-      "url": "https://arxiv.org/abs/2612.00254",
-      "flagged": "",
-      "id": "live-1796195084001-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs",
-      "summary": "Polaris-Mist improves redaction of sensitive data in enterprise settings using LLMs and CRFs, balancing accuracy and performance.",
-      "url": "https://arxiv.org/abs/2612.00074",
-      "flagged": "",
-      "id": "live-1796195084001-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
-      "summary": "GLIMPSE enables LLM agents to interact with live map services by probing, sampling, and executing queries against spatial data.",
-      "url": "https://arxiv.org/abs/2612.00323",
-      "flagged": "",
-      "id": "live-1796195084001-5",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797498000021,
+  "checkedAt": 1797502308518,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-17",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Mistral 5 Flash and Nano on AI Gateway",
+      "summary": "Mistral 5 Flash and Nano models are now available on Vercel's AI Gateway, offering mixture-of-experts reasoning with low, high, or max effort.",
+      "url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797563843360-0",
+      "type": "API & tooling",
+      "models": [
+        "mistral"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
       "source": "arXiv",
       "tier": "Primary",
       "section": "innovation",
@@ -2181,23 +2197,9 @@
         "mistral"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "EVA-Bench multilingual",
-      "summary": "Hugging Face expands EVA-Bench to support multilingual evaluation, providing insights beyond English-only benchmarks.",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "flagged": "",
-      "id": "live-1796224545092-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797553920284,
+  "checkedAt": 1797563843379,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

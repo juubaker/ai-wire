@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-18",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "GPT-Live-1.2 with Full-Duplex Video",
+      "summary": "OpenAI introduces GPT-Live-1.2, which supports full-duplex video in ChatGPT and the OpenAI API, enabling real-time interaction with shared visuals.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "flagged": "",
+      "id": "live-1797612967199-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-18",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2174,25 +2190,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Mid-conversation instructions in Gemini API",
-      "summary": "Google introduces mid-conversation instruction updates in the Gemini API, allowing dynamic changes to system instructions and tools while preserving the prompt cache.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "flagged": "",
-      "id": "live-1796325108184-1",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797578348448,
+  "checkedAt": 1797612967211,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

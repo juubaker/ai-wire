@@ -5,6 +5,20 @@
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
+      "title": "Mobilizing Patient Outcome Analysis by Small Language Models",
+      "summary": "Develops an efficient clinical inference pipeline that reduces patient-note context while preserving information relevant to patient outcomes, enabling resource-efficient mobile health systems.",
+      "url": "https://arxiv.org/abs/2612.27546",
+      "flagged": "",
+      "id": "live-1797578348434-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
       "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
       "summary": "Graph-based RAG methods now better handle closed corpora by identifying implicit relationships in entity-relation graphs, improving performance in technical domains.",
       "url": "https://arxiv.org/abs/2612.27273",
@@ -2176,23 +2190,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Molmo 3: 3D understanding and grounding",
-      "summary": "Hugging Face introduces Molmo 3, an open vision-language model that brings 3D understanding and grounding capabilities to multimodal tasks.",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "flagged": "",
-      "id": "live-1796325108184-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797574658037,
+  "checkedAt": 1797578348448,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

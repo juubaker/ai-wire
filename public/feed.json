@@ -5,6 +5,20 @@
       "source": "Vercel",
       "tier": "Primary",
       "section": "product",
+      "title": "Observability Plus No Longer Counts Cache Writes as CDN Requests",
+      "summary": "Vercel updates Observability Plus to align with CDN billing by no longer counting cache writes as billable events, with new billing details for ISR Writes starting in January 2027.",
+      "url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+      "flagged": "",
+      "id": "live-1797634087533-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
       "title": "Gemini Helium on AI Gateway",
       "summary": "Vercel now offers Gemini Helium, a new model from Google designed for high-volume workflows and fast coding with lower latency and cost.",
       "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
@@ -2176,23 +2190,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "SOM-Gold: Hyperspectral Mineral Exploration",
-      "summary": "SOM-Gold is a comparative representation learning framework for hyperspectral mineral exploration, enabling unsupervised clustering of spectral data.",
-      "url": "https://arxiv.org/abs/2612.02464",
-      "flagged": "",
-      "id": "live-1796343242534-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797626603988,
+  "checkedAt": 1797634087542,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

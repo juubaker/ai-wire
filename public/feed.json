@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-17",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context",
+      "summary": "Frames introduces the prompt cache as a third category of agent context, alongside memory and skills, offering new ways to manage costs and improve efficiency in long-running agents.",
+      "url": "https://arxiv.org/abs/2612.25352",
+      "flagged": "",
+      "id": "live-1797553920269-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-17",
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
@@ -2181,23 +2195,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-02",
-      "source": "Cloudflare",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Varlock joins Cloudflare",
-      "summary": "Cloudflare acquires Varlock to enhance environment variable security and schema validation in AI workflows.",
-      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-      "flagged": "",
-      "id": "live-1796224545092-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797539128922,
+  "checkedAt": 1797553920284,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

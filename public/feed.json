@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-18",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Gemini Helium on AI Gateway",
+      "summary": "Vercel now offers Gemini Helium, a new model from Google designed for high-volume workflows and fast coding with lower latency and cost.",
+      "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797626603979-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-18",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2174,25 +2190,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "How we measure alignment",
-      "summary": "OpenAI outlines methods for measuring model alignment through static evals, monitoring, and adversarial auditing, providing transparency on limitations and capabilities.",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "flagged": "",
-      "id": "live-1796325108184-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797612967211,
+  "checkedAt": 1797626603988,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

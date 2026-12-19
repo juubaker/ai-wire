@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "date": "2026-12-19",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Muse Glimmer 1.5 on AI Gateway",
+      "summary": "Muse Glimmer 1.5, a 30B dense open-weight model, is now available on AI Gateway. It improves on coding and multi-step agentic tasks with a larger context window and native video support.",
+      "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797721790269-0",
+      "type": "API & tooling",
+      "models": [
+        "muse"
+      ],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-18",
       "source": "Hugging Face",
       "tier": "Primary",
@@ -2181,23 +2197,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "DLA: Decomposed Latent Attention",
-      "summary": "DLA introduces a method for decomposing latent attention in looped language models, reducing inference memory overhead by storing mean states and compressing variation into low-dimensional codes for efficient reconstruction.",
-      "url": "https://arxiv.org/abs/2612.02990",
-      "flagged": "",
-      "id": "live-1796351992089-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797672443832,
+  "checkedAt": 1797721790279,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

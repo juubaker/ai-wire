@@ -2,6 +2,53 @@
   "items": [
     {
       "date": "2026-12-18",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Faster Inference with Etched",
+      "summary": "OpenAI models achieve faster inference on Etched chips, with a Kimi-K3 kernel reaching 97% of its performance ceiling. This improves deployment efficiency for latency-sensitive applications.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "flagged": "",
+      "id": "live-1797658070491-0",
+      "type": "API & tooling",
+      "models": [
+        "kimi",
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "raven-1 Free on AI Gateway",
+      "summary": "raven-1, a trajectory model for evaluating agent runs, is now free on AI Gateway through December 31, 2026. It provides detailed scoring and evidence-based analysis of agent behavior.",
+      "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "flagged": "",
+      "id": "live-1797658070491-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Anthropic SDK",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Anthropic SDK v1.23.0 Release",
+      "summary": "The Anthropic SDK introduces features like Claude Science in usage reports and improved MCP tool results handling, enhancing analytics and tool integration for developers.",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
+      "flagged": "",
+      "id": "live-1797658070491-2",
+      "type": "API & tooling",
+      "models": [
+        "claude"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-18",
       "source": "arXiv",
       "tier": "Primary",
       "section": "innovation",
@@ -2148,53 +2195,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "MAI-Transcribe-2.5 on AI Gateway",
-      "summary": "Vercel now offers MAI-Transcribe-2.5, a high-speed audio transcription tool from Microsoft AI, capable of transcribing an hour of audio in under six seconds across 65 languages with speaker diarization and custom keyword support. This improves the efficiency of audio processing workflows.",
-      "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
-      "flagged": "",
-      "id": "live-1796347092825-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "OpenAI Python SDK v3.63.0",
-      "summary": "The OpenAI Python SDK now supports monthly spend limits on project API keys, improving cost management for developers.",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
-      "flagged": "",
-      "id": "live-1796343242534-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "VisionPsy2: On-Device VLMs",
-      "summary": "Hugging Face launches VisionPsy2, a vision-language model optimized for on-device use with sub-1B parameters, enhancing efficiency for mobile applications.",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "flagged": "",
-      "id": "live-1796343242534-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797641849817,
+  "checkedAt": 1797658070508,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

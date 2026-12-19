@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-18",
+      "source": "Hugging Face",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Qwen4 Harness Adapters for Efficient Agentic Coding",
+      "summary": "Hugging Face introduces Qwen4 harness adapters, enabling efficient agentic coding at every reasoning level. This innovation streamlines the development of complex agent systems by optimizing model interactions and task execution.",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "flagged": "",
+      "id": "live-1797672443823-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-18",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2181,23 +2195,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "SCOPE: Traffic Imputation with Conditional Diffusion",
-      "summary": "SCOPE is a conditional diffusion model that combines observed boundaries with signal generation for probabilistic traffic imputation, improving accuracy under incomplete sensor data by using a fixed bidirectional scaffold.",
-      "url": "https://arxiv.org/abs/2612.02463",
-      "flagged": "",
-      "id": "live-1796351992089-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797658070508,
+  "checkedAt": 1797672443832,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

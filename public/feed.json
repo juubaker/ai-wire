@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-18",
+      "source": "arXiv",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "MinervaE: Multilingual MoE Model",
+      "summary": "An open-source multilingual Mixture-of-Experts model pretrained on 8.3T tokens, supporting 20 languages and improving cross-lingual training strategies.",
+      "url": "https://arxiv.org/abs/2612.27322",
+      "flagged": "",
+      "id": "live-1797641849808-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-18",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2178,23 +2192,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-03",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "AI SDK 7.1 Release",
-      "summary": "Vercel's AI SDK 7.1 adds control over long-running tasks and loops, improving the durability and scalability of AI workflows.",
-      "url": "https://vercel.com/blog/ai-sdk-7-1",
-      "flagged": "",
-      "id": "live-1796343242534-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797637928711,
+  "checkedAt": 1797641849817,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

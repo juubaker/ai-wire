@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-21",
+      "source": "Hugging Face",
+      "tier": "Primary",
+      "section": "product",
+      "title": "DFlash2 Drafters",
+      "summary": "DFlash2 drafters enable up to 4.5x faster LFM3 performance on mobile devices.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "flagged": "",
+      "id": "live-1797879046015-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-21",
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
@@ -2185,23 +2199,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Vercel CLI supports OIDC token exchange",
-      "summary": "Secure alternative to PATs for CI/CD workflows, improving access control and security.",
-      "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
-      "flagged": "",
-      "id": "live-1796468305110-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797868010557,
+  "checkedAt": 1797879046024,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

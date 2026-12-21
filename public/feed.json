@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-21",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Claude Opus 5.6 and Sonnet 5.6 on AI Gateway",
+      "summary": "Vercel now offers Claude Opus 5.6 and Sonnet 5.6 from Anthropic on AI Gateway with batch processing support. This improves performance on complex engineering and coding tasks.",
+      "url": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797883227021-0",
+      "type": "API & tooling",
+      "models": [
+        "claude"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-21",
       "source": "Hugging Face",
       "tier": "Primary",
       "section": "product",
@@ -2185,23 +2201,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Amazon Ergo 1.0 in Token Pass",
-      "summary": "New model available with 1M-token context window and tool calling, offering cost-effective on-device use.",
-      "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
-      "flagged": "",
-      "id": "live-1796468305110-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797879046024,
+  "checkedAt": 1797883227055,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

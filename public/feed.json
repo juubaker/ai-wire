@@ -2,6 +2,38 @@
   "items": [
     {
       "date": "2026-12-21",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "GPT-Ada Physics Research",
+      "summary": "OpenAI's GPT-Ada helped physicists model an accelerating universe and advance real-time Standard Model simulations. This advances scientific research capabilities using AI.",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "flagged": "",
+      "id": "live-1797864327389-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "OpenAI Voyager Program",
+      "summary": "OpenAI Voyager provides access to next-gen AI capabilities for solving complex problems. This opens new avenues for research and development.",
+      "url": "https://openai.com/index/voyager",
+      "flagged": "",
+      "id": "live-1797864327389-1",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-21",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2167,39 +2199,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "ChatGPT Enterprise Access for California Government",
-      "summary": "OpenAI offers ChatGPT Enterprise with no monthly platform fee per user and 50% off usage to eligible California state and local agencies.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "flagged": "",
-      "id": "live-1796405873298-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Lead into Gold: Synthetic Deduction Data for LLMs",
-      "summary": "A paper shows synthetic deduction data can improve LLM instruction tuning by generating multi-hop problems with no model involvement. This could change how models are trained for complex reasoning tasks.",
-      "url": "https://arxiv.org/abs/2612.04365",
-      "flagged": "",
-      "id": "live-1796371523471-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797842264545,
+  "checkedAt": 1797864327396,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+      "summary": "Quantum-inspired Contrastive Mixture-of-Experts (CMoE) improves control tasks by using spectral routing mechanisms inspired by quantum mechanics, enhancing expert diversity and performance.",
+      "url": "https://arxiv.org/abs/2612.29460",
+      "flagged": "",
+      "id": "live-1797868010543-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-21",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2185,23 +2199,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-04",
-      "source": "Ollama",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Ollama v0.40.21",
-      "summary": "New Qwen4-35B-A3B model added, along with updates to build and documentation.",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
-      "flagged": "",
-      "id": "live-1796468305110-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797864327396,
+  "checkedAt": 1797868010557,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

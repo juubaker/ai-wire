@@ -5,6 +5,34 @@
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
+      "title": "Models Quote, Code Verifies, Humans Judge",
+      "summary": "AI-assisted peer review framework uses verifiable code to reduce false evidence in reviews. Improves trust in automated systems.",
+      "url": "https://arxiv.org/abs/2612.31590",
+      "flagged": "",
+      "id": "live-1797939070577-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Scaling Up While Scaling Down",
+      "summary": "Framework for coordinating smaller open-weight agents. Enables cost-effective and scalable multi-agent systems.",
+      "url": "https://arxiv.org/abs/2612.31619",
+      "flagged": "",
+      "id": "live-1797939070577-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
       "title": "Automating Systematic Reviews with LLM Agents",
       "summary": "A paper explores using LLM agents to automate systematic reviews in ophthalmology, highlighting challenges in accuracy and evidence extraction.",
       "url": "https://arxiv.org/abs/2612.31549",
@@ -2170,37 +2198,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Workflow SDK adds durable rate limits",
-      "summary": "The Workflow SDK now includes experimental_rateLimit(), allowing control over API and model provider calls to prevent rate limit exhaustion across project environments.",
-      "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
-      "flagged": "",
-      "id": "live-1796674589615-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning",
-      "summary": "FedRACE-P is a personalized FL framework that combines exposure-weighted tail risk and risk-aware aggregation for credit risk modeling under heterogeneous bank portfolios.",
-      "url": "https://arxiv.org/abs/2612.06331",
-      "flagged": "",
-      "id": "live-1796670841479-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797935398321,
+  "checkedAt": 1797939070584,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

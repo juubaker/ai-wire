@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-22",
+      "source": "Cloudflare",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Autonomous WAF for AI-Powered Threats",
+      "summary": "Cloudflare introduced Autonomous WAF, an AI-driven security tool that detects and blocks sophisticated cyber attacks in real-time.",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "flagged": "",
+      "id": "live-1797973450237-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2180,25 +2194,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Perplexity Uses Codex and Daybreak",
-      "summary": "Perplexity integrates Codex and Daybreak for secure AI search and complex task completion. This expands the use cases for these models in enterprise applications.",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "flagged": "",
-      "id": "live-1796757684852-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797969762879,
+  "checkedAt": 1797973450245,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

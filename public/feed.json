@@ -2,6 +2,50 @@
   "items": [
     {
       "date": "2026-12-21",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "GPT-Live 1.2 on AI Gateway",
+      "summary": "OpenAI's full-duplex voice model is now available on AI Gateway. It improves reasoning, speech consistency, and speaker separation, enabling more natural voice interactions.",
+      "url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797916409939-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "SubQ Savant 1.5 on AI Gateway",
+      "summary": "A long-context reasoning model for coding and large-scale tasks is now available on AI Gateway. It offers improved code writing, tool calling, and lower latency for complex workflows.",
+      "url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1797916409939-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Vercel Schedules SDK in Python",
+      "summary": "Vercel now supports Python in its Schedules SDK, allowing developers to define static and dynamic schedules for running Python functions without HTTP endpoints.",
+      "url": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+      "flagged": "",
+      "id": "live-1797916409939-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-21",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2154,54 +2198,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Level of Detail Attention",
-      "summary": "LoD Attention represents less important keys and values at reduced resolution instead of discarding them. It achieves efficient inference with minimal changes to pretrained model weights, improving performance in language inference tasks.",
-      "url": "https://arxiv.org/abs/2612.06330",
-      "flagged": "",
-      "id": "live-1796627974845-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Joint statement on cryptography",
-      "summary": "OpenAI and Anthropic highlight vulnerabilities in current cryptography and advocate for faster adoption of NIST's post-quantum standards, which are secure against quantum threats.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "flagged": "",
-      "id": "live-1796613363844-0",
-      "type": "API & tooling",
-      "models": [
-        "claude",
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-05",
-      "source": "Ollama",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Ollama v0.40.22",
-      "summary": "Ollama improved rendering for Qwen4, optimized Inkling 2 Mini on Metal, and added persistent conversation caches. These updates enhance performance and user experience for developers using LLMs.",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
-      "flagged": "",
-      "id": "live-1796500468514-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797887275740,
+  "checkedAt": 1797916409956,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

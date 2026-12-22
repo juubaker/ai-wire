@@ -2,6 +2,52 @@
   "items": [
     {
       "date": "2026-12-22",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "ChatGPT for Financial Services with GPT-6.3 Astra",
+      "summary": "OpenAI released a financial services version of ChatGPT with enhanced financial reasoning and search capabilities. This improves tools for financial data analysis and company screening.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "flagged": "",
+      "id": "live-1797969762870-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Anthropic SDK",
+      "tier": "Primary",
+      "section": "product",
+      "title": "SDK Updates with Claude Tag Bundles and Resumption",
+      "summary": "Anthropic SDK added support for Claude Tag Bundles and resumption features, improving flexibility and reliability in managing AI interactions.",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "flagged": "",
+      "id": "live-1797969762870-1",
+      "type": "API & tooling",
+      "models": [
+        "claude"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Cloudflare",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Anti-DoS Protection for Cloudflare Realtime",
+      "summary": "Cloudflare implemented anti-DoS protection using eBPF socket filters, enhancing security and performance for real-time applications.",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "flagged": "",
+      "id": "live-1797969762870-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
       "source": "Cloudflare",
       "tier": "Primary",
       "section": "product",
@@ -2150,55 +2196,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "TraceGate for Local Agents",
-      "summary": "TraceGate offers a trace substrate and evaluation protocol for local agents, enabling cross-runtime trace normalization and layered quality gates for better process checks and reusability.",
-      "url": "https://arxiv.org/abs/2612.08011",
-      "flagged": "",
-      "id": "live-1796757684852-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Millennium expands access to OpenAI models",
-      "summary": "OpenAI engineers will continue working with investment firm’s teams under a multiyear agreement.",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "flagged": "",
-      "id": "live-1796753658991-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Nano Banana 3 for image editing",
-      "summary": "Google Search now lets users create and edit images with precise step-by-step control and transparent backgrounds.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "flagged": "",
-      "id": "live-1796753658991-1",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797966078940,
+  "checkedAt": 1797969762879,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

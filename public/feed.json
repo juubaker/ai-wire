@@ -2,6 +2,36 @@
   "items": [
     {
       "date": "2026-12-22",
+      "source": "Google DeepMind",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Real-Time Security Oversight for AI Agents",
+      "summary": "Google DeepMind introduces an agent for real-time security monitoring, enhancing system safety and control for developers building AI systems.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "flagged": "",
+      "id": "live-1797950088986-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Privacy-First Virtual Counselor for SBIRT",
+      "summary": "A new virtual counselor integrates LLMs with privacy-first architectures to support substance use screening, enhancing clinical workflows.",
+      "url": "https://arxiv.org/abs/2612.31537",
+      "flagged": "",
+      "id": "live-1797950088986-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
       "source": "arXiv cs.AI",
       "tier": "Primary",
       "section": "innovation",
@@ -2168,37 +2198,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text",
-      "summary": "TRACE-Bench is introduced as an end-to-end benchmark for causal effect estimation using text-based covariates, addressing challenges in population shifts and causal mechanisms.",
-      "url": "https://arxiv.org/abs/2612.06351",
-      "flagged": "",
-      "id": "live-1796713154536-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Nomi-Mem: Sparse-Dense Memory Self-Organization for LLM Agents",
-      "summary": "Nomi-Mem is a memory framework inspired by hippocampus-neocortex interactions, enabling better associative memory organization and retrieval for LLM agents.",
-      "url": "https://arxiv.org/abs/2612.06375",
-      "flagged": "",
-      "id": "live-1796713154536-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797946413977,
+  "checkedAt": 1797950088997,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

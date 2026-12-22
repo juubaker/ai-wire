@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-22",
+      "source": "Mistral",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Mistral Discovery Launch",
+      "summary": "Mistral launches a dedicated research team for science, offering open models and tools for physicists, chemists, and mathematicians. This expands collaborative research capabilities for academic and industrial users.",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "flagged": "",
+      "id": "live-1797953767303-0",
+      "type": "API & tooling",
+      "models": [
+        "mistral"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
       "source": "Google DeepMind",
       "tier": "Primary",
       "section": "product",
@@ -2184,23 +2200,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "summary": "A paper shows that implicit preference updates in personalized LLM agents depend on the interaction system rather than the model alone. This highlights challenges in maintaining alignment over time.",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "flagged": "",
-      "id": "live-1796713154536-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797950088997,
+  "checkedAt": 1797953767307,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

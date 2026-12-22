@@ -2,6 +2,34 @@
   "items": [
     {
       "date": "2026-12-22",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Search-Budget Parity Auditing for AutoResearch",
+      "summary": "A new method ensures fair comparison between baselines and methods in recommender systems research by tracking search effort.",
+      "url": "https://arxiv.org/abs/2612.31572",
+      "flagged": "",
+      "id": "live-1797957444925-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Pirates of America: Conflict Evaluation Framework",
+      "summary": "An open-source environment simulates adversarial dynamics for testing agentic systems in complex, customizable conflict scenarios.",
+      "url": "https://arxiv.org/abs/2612.31562",
+      "flagged": "",
+      "id": "live-1797957444925-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
       "source": "Mistral",
       "tier": "Primary",
       "section": "product",
@@ -2170,39 +2198,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Muse Ember 1.1 available on AI Gateway",
-      "summary": "Meta's Muse Ember 1.1 is now free to use on AI Gateway for coding and agent workflows.",
-      "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
-      "flagged": "",
-      "id": "live-1796753658991-3",
-      "type": "API & tooling",
-      "models": [
-        "muse"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "DECAL for multi-modal image evaluation",
-      "summary": "DECAL provides a theoretical framework for evaluating alignment between generated images and prompts in multi-modal models.",
-      "url": "https://arxiv.org/abs/2612.07999",
-      "flagged": "",
-      "id": "live-1796753658991-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797953767307,
+  "checkedAt": 1797957444935,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

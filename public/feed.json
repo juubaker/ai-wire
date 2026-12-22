@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-22",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "summary": "First automated global map of AI harms with geolocation and harm-centered taxonomy for ethical AI research.",
+      "url": "https://arxiv.org/abs/2612.31466",
+      "flagged": "",
+      "id": "live-1797946413972-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2182,25 +2196,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "AI Evaluation Intensive Course with Kaggle",
-      "summary": "Google and Kaggle launch a 5-Day AI Evaluation Intensive course, offering developers tools to assess and improve model performance.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "flagged": "",
-      "id": "live-1796682384355-0",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797939070584,
+  "checkedAt": 1797946413977,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

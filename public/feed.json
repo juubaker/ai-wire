@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-22",
+      "source": "Cloudflare",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Defending Against AI-Powered Cyber Attacks",
+      "summary": "Cloudflare reports a 3,000% increase in incident response calls due to AI-powered attacks, offering insights into new attack vectors and mitigation strategies for system builders.",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "flagged": "",
+      "id": "live-1797966078935-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-22",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2182,25 +2196,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Google DeepMind",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Nano Banana 3 for creative image control",
-      "summary": "Nano Banana 3 provides users with precise creative control over image generation and editing.",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "flagged": "",
-      "id": "live-1796753658991-2",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797957444935,
+  "checkedAt": 1797966078940,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

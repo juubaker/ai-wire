@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "date": "2026-12-23",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "MiniSkydive: Full-Duplex Agent for Real-Time Computer Use",
+      "summary": "MiniSkydive is a training-free full-duplex agent for real-time computer use, enabling continuous interaction without relying on heavyweight reasoning. This could improve the responsiveness of AI agents in desktop environments.",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "flagged": "",
+      "id": "live-1798009733831-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Just-in-Time Speculative Decoding",
+      "summary": "This paper introduces just-in-time speculative decoding, a method that accelerates generation by learning a draft model online during generation. This could improve inference performance for large language models.",
+      "url": "https://arxiv.org/abs/2612.35758",
+      "flagged": "",
+      "id": "live-1798009733831-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "HERMES: Pre-trained Model for Intraday Forecasting",
+      "summary": "HERMES is a Transformer encoder pre-trained on financial data for intraday volatility and volume forecasting. This could improve the accuracy of financial predictions using AI models.",
+      "url": "https://arxiv.org/abs/2612.35709",
+      "flagged": "",
+      "id": "live-1798009733831-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Systems",
+      "summary": "FinMAS is a benchmark for evaluating indirect prompt injection in financial multi-agent systems. This could help improve the security of AI-driven financial applications.",
+      "url": "https://arxiv.org/abs/2612.35728",
+      "flagged": "",
+      "id": "live-1798009733831-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "CSForge: Autonomous Construction of Research Environments",
+      "summary": "CSForge is an automated pipeline for constructing verifiable environments for computer science research agents. This could improve the reproducibility and scalability of AI research.",
+      "url": "https://arxiv.org/abs/2612.35575",
+      "flagged": "",
+      "id": "live-1798009733831-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-22",
       "source": "Cloudflare",
       "tier": "Primary",
@@ -2120,83 +2190,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Scaling Coordinated Response to Critical Vulnerabilities",
-      "summary": "OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available, improving security for its models and integrations.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "flagged": "",
-      "id": "live-1796836944332-5",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "ZIGAT-MAE for crime-risk forecasting",
-      "summary": "ZIGAT-MAE is a context-conditioned graph attention network that forecasts spatio-temporal urban crime risk using masked autoencoders. This model addresses zero-inflated data and heterogeneous urban features, offering new approaches for predictive policing.",
-      "url": "https://arxiv.org/abs/2612.07993",
-      "flagged": "",
-      "id": "live-1796772823491-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "LAGEN: Vision-Language Agents Latency Awareness",
-      "summary": "LAGEN investigates how vision-language agents handle latency in real-time environments, providing insights into optimizing inference speed and deployment strategies for interactive systems.",
-      "url": "https://arxiv.org/abs/2612.08038",
-      "flagged": "",
-      "id": "live-1796772823491-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Adaptive Curriculum Learning for RL Fine-Tuning",
-      "summary": "Adaptive curriculum learning with difficulty-based entropy regularization enhances reinforcement learning fine-tuning of large language models, improving efficiency and performance on complex tasks.",
-      "url": "https://arxiv.org/abs/2612.08005",
-      "flagged": "",
-      "id": "live-1796765454287-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Gemini Nano Banana 3 on AI Gateway",
-      "summary": "Gemini Nano Banana 3 is now available on AI Gateway, allowing users to generate and edit images with up to 4K resolution and transparent backgrounds.",
-      "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
-      "flagged": "",
-      "id": "live-1796761770074-0",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1797973450245,
+  "checkedAt": 1798009733842,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

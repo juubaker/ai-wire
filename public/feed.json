@@ -2,6 +2,36 @@
   "items": [
     {
       "date": "2026-12-23",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "OpenAI Python SDK v3.76.0",
+      "summary": "New features include showing which project rate limits inherit organization defaults, improving API usability for developers.",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+      "flagged": "",
+      "id": "live-1798021313196-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "DemandKV: Learned Sparse Attention for LLM Serving",
+      "summary": "A serving system that unites learned sparse attention on frozen models with tiered KV caching to reduce GPU HBM usage in multi-turn applications.",
+      "url": "https://arxiv.org/abs/2612.35756",
+      "flagged": "",
+      "id": "live-1798021313196-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2162,37 +2192,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Coding2Anything: A Common Paradigm for Code-Generated Outputs",
-      "summary": "Coding2Anything presents a unified framework for understanding code generation across different domains, arguing that code serves as an interface for generation and control in media production, interactive world building, and physical control.",
-      "url": "https://arxiv.org/abs/2612.11844",
-      "flagged": "",
-      "id": "live-1796836944332-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Orthogonal Scaling in Agentic AI: Small Model Outperforms Large Ones on Safety Guardrails",
-      "summary": "A study shows that a 0.8B small language model outperforms 70B-671B LLMs on safety guardrails, suggesting that scaling parameters or compute may not guarantee deterministic AI safety.",
-      "url": "https://arxiv.org/abs/2612.11826",
-      "flagged": "",
-      "id": "live-1796836944332-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798009733842,
+  "checkedAt": 1798021313203,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

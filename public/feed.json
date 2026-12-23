@@ -5,6 +5,22 @@
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
+      "title": "Vercel Daemons in Custom Environments",
+      "summary": "Vercel Daemons now run in custom environments, allowing staging and QA to mirror production setups. This change improves consistency across deployment stages for LLM system builders.",
+      "url": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+      "flagged": "",
+      "id": "live-1798051241469-0",
+      "type": "API & tooling",
+      "models": [
+        "gpt"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "OpenAI",
+      "tier": "Primary",
+      "section": "product",
       "title": "OpenAI Python SDK v3.76.0",
       "summary": "New features include showing which project rate limits inherit organization defaults, improving API usability for developers.",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
@@ -2178,23 +2194,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "summary": "This paper presents a safety-gated, dual-pillar framework for evaluating LLMs in healthcare, balancing clinical precision with empathetic communication while avoiding ungrounded medical advice.",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "flagged": "",
-      "id": "live-1796836944332-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798021313203,
+  "checkedAt": 1798051241478,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

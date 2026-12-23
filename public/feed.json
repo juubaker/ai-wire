@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-23",
+      "source": "Cloudflare",
+      "tier": "Primary",
+      "section": "product",
+      "title": "TEPD Disaggregation for Multimodal LLMs",
+      "summary": "Cloudflare introduces TEPD disaggregation to improve efficiency in serving multimodal LLMs by separating tokenizer and vision encoder functions, enhancing throughput and routing.",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "flagged": "",
+      "id": "live-1798058815187-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
       "source": "Vercel",
       "tier": "Primary",
       "section": "product",
@@ -2180,23 +2194,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Reflex-Guard: Low-Latency Guardrail for LLM Prompt Safety",
-      "summary": "Reflex-Guard uses dense semantic embeddings to provide a low-latency alternative to cloud moderation APIs, offering a compact classifier that avoids the costs of external moderation while maintaining safety.",
-      "url": "https://arxiv.org/abs/2612.11742",
-      "flagged": "",
-      "id": "live-1796836944332-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798055129323,
+  "checkedAt": 1798058815198,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

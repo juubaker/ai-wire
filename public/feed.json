@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-23",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "MCP Observability Shows Response Sizes",
+      "summary": "Vercel now displays response sizes from MCP servers in observability tools, helping manage context window usage by agents.",
+      "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "flagged": "",
+      "id": "live-1798055129314-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2180,23 +2194,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "IMPACT: Measuring Conditional Workflow Responses to Model Substitution",
-      "summary": "IMPACT is a methodology for measuring the effects of substituting smaller models for larger ones in stateful LLM agents, showing how changes in one step can propagate through the entire workflow.",
-      "url": "https://arxiv.org/abs/2612.11747",
-      "flagged": "",
-      "id": "live-1796836944332-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798051241478,
+  "checkedAt": 1798055129323,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

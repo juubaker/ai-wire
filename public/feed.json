@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-23",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "TiaoQi: Solved Game for Concept Validation",
+      "summary": "TiaoQi provides a benchmark for validating concept claims in neural networks using exact ground truth from a solved game, enhancing transparency in model reasoning.",
+      "url": "https://arxiv.org/abs/2612.35534",
+      "flagged": "",
+      "id": "live-1798076282130-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
       "source": "Cloudflare",
       "tier": "Primary",
       "section": "product",
@@ -2180,23 +2194,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "PESCO-RSI: Constitutional Multi-Order Recursive Self-Improvement",
-      "summary": "PESCO-RSI introduces a constitutional framework for recursive self-improvement in agents, separating immutable verification kernels from mutable components.",
-      "url": "https://arxiv.org/abs/2612.11856",
-      "flagged": "",
-      "id": "live-1796850062191-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798058815198,
+  "checkedAt": 1798076282137,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

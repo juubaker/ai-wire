@@ -2,6 +2,50 @@
   "items": [
     {
       "date": "2026-12-24",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "GLM 5.4 on Vercel Token Pass",
+      "summary": "Vercel now offers GLM 5.4 from Z.ai via Token Pass, enabling developers to use the model for coding and agentic tasks with support for tool calling and structured output.",
+      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "flagged": "",
+      "id": "live-1798140977858-0",
+      "type": "API & tooling",
+      "models": [
+        "glm"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Nitro v3 on Vercel",
+      "summary": "Vercel's Nitro v3 framework is now stable and in production, offering faster builds and a smaller core with support for Workflow Server.",
+      "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "flagged": "",
+      "id": "live-1798140977858-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "vgpu Library for Agents",
+      "summary": "Vercel introduces vgpu, an open-source WebGPU library designed for agents to render and inspect shader results without requiring a GPU.",
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "flagged": "",
+      "id": "live-1798140977858-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-24",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2142,57 +2186,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "SynthID Detector Update",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API, improving content authenticity verification for developers.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "flagged": "",
-      "id": "live-1796932934923-0",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Playground Expansion",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages, enabling broader accessibility for building and sharing browser games without coding.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "flagged": "",
-      "id": "live-1796932934923-1",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Search Live Visual Responses",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations, enhancing user interaction with Gemini 4 models.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "flagged": "",
-      "id": "live-1796932934923-2",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798099144562,
+  "checkedAt": 1798140977870,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

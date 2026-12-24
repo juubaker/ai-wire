@@ -5,6 +5,34 @@
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
+      "title": "Organ-System Representation Learning",
+      "summary": "This paper introduces a method to organize pre-operative clinical data into organ systems, enabling more interpretable mortality predictions by learning separate embeddings for each system. This aids clinicians in understanding model predictions.",
+      "url": "https://arxiv.org/abs/2612.35532",
+      "flagged": "",
+      "id": "live-1798079966883-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "BRIDGE: Expert Routing for Graph Learning",
+      "summary": "BRIDGE is an LLM-enhanced framework for adaptive graph learning in brain networks, using region-specific identities to guide expert routing. This improves modeling of psychiatric disorders by incorporating biologically grounded guidance.",
+      "url": "https://arxiv.org/abs/2612.35823",
+      "flagged": "",
+      "id": "live-1798079966883-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-23",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
       "title": "TiaoQi: Solved Game for Concept Validation",
       "summary": "TiaoQi provides a benchmark for validating concept claims in neural networks using exact ground truth from a solved game, enhancing transparency in model reasoning.",
       "url": "https://arxiv.org/abs/2612.35534",
@@ -2166,37 +2194,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Cloudflare",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Open-sourcing the new security-audit skill",
-      "summary": "New security-audit skill finds bugs missed by other tools, runs on any frontier model, and is built from real-world bug data.",
-      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "flagged": "",
-      "id": "live-1796850062191-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-09",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "The State of Production AI in 2026",
-      "summary": "AI Gateway Production Index shows two primary races: one for most capable model, one for highest-volume workloads, with open-weight models leading in volume.",
-      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-      "flagged": "",
-      "id": "live-1796850062191-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798076282137,
+  "checkedAt": 1798079966891,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

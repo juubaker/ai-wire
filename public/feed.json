@@ -5,6 +5,48 @@
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
+      "title": "Contrix Contract Benchmark",
+      "summary": "Contrix outperforms frontier models in contract extraction with lower cost, suggesting more efficient tools for legal and financial document processing.",
+      "url": "https://arxiv.org/abs/2612.38005",
+      "flagged": "",
+      "id": "live-1798099144549-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "MathStack-DE",
+      "summary": "A new corpus with executable grading for math problems enables more accurate and detailed assessment of mathematical reasoning in AI systems.",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "flagged": "",
+      "id": "live-1798099144549-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
+      "summary": "This framework improves functional diversity in MoE architectures, offering better load balancing and performance in large-scale models.",
+      "url": "https://arxiv.org/abs/2612.37934",
+      "flagged": "",
+      "id": "live-1798099144549-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
       "title": "Decision Assistants",
       "summary": "A paper introduces models trained to predict action consequences, aiding users in decision-making. This could enhance agent systems by improving action selection based on predicted outcomes.",
       "url": "https://arxiv.org/abs/2612.37771",
@@ -2148,53 +2190,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Google DeepMind",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "AlphaFold Kinome Mapping",
-      "summary": "AlphaFold Kinome maps how cells send signals across six species using 3D protein structures, advancing biological research and drug discovery.",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "flagged": "",
-      "id": "live-1796932934923-3",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Phonon TTS now speaks 15 languages",
-      "summary": "Hugging Face's Phonon TTS now supports 15 languages, expanding multilingual text-to-speech capabilities for developers.",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "flagged": "",
-      "id": "live-1796918691090-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "tier": "Primary",
-      "section": "product",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition",
-      "summary": "Hugging Face introduces QVAC TranscribePsy2, a multilingual speech recognition model with improved accuracy across phone and GPU platforms.",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "flagged": "",
-      "id": "live-1796918691090-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798092832568,
+  "checkedAt": 1798099144562,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

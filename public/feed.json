@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "date": "2026-12-24",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Decision Assistants",
+      "summary": "A paper introduces models trained to predict action consequences, aiding users in decision-making. This could enhance agent systems by improving action selection based on predicted outcomes.",
+      "url": "https://arxiv.org/abs/2612.37771",
+      "flagged": "",
+      "id": "live-1798092832556-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Emergence of a minimal world model in model-free agents",
+      "summary": "Model-free agents develop internal representations of their environment and body state, offering insights into how agents can learn to navigate complex, partially observable environments.",
+      "url": "https://arxiv.org/abs/2612.37772",
+      "flagged": "",
+      "id": "live-1798092832556-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "HausaPref: Toward LLM Alignment in Hausa",
+      "summary": "A native-speaker preference dataset for Hausa is introduced, aiming to improve alignment for African languages, with low initial agreement but improved results after calibration.",
+      "url": "https://arxiv.org/abs/2612.37883",
+      "flagged": "",
+      "id": "live-1798092832556-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Production Engineering Benchmark (PEB)",
+      "summary": "A new benchmark evaluates AI agents on live production systems, focusing on real-world engineering tasks like system changes and release processes, beyond traditional fixed tests.",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "flagged": "",
+      "id": "live-1798092832556-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-23",
       "source": "arXiv cs.LG",
       "tier": "Primary",
@@ -2136,67 +2192,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization",
-      "summary": "FineSum is a compact 8B-parameter LLM trained for enterprise issue summarization and knowledge base retrieval, using distillation from a LLaMA-3.3-70B-Instruct teacher.",
-      "url": "https://arxiv.org/abs/2612.13750",
-      "flagged": "",
-      "id": "live-1796918691090-2",
-      "type": "API & tooling",
-      "models": [
-        "llama"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
-      "summary": "Myla is a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference, optimizing hardware utilization.",
-      "url": "https://arxiv.org/abs/2612.13878",
-      "flagged": "",
-      "id": "live-1796918691090-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding",
-      "summary": "ELIAS introduces adaptive speculative decoding for efficient LLM inference in the collaborative edge-cloud continuum, improving response quality and efficiency.",
-      "url": "https://arxiv.org/abs/2612.13901",
-      "flagged": "",
-      "id": "live-1796918691090-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-10",
-      "source": "Cloudflare",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Cloud Workload Security: Policy Check Before Cloud Changes",
-      "summary": "Cloudflare introduces Cloud Workload Security, a tool that prevents risky cloud API calls before they take effect, enhancing infrastructure security.",
-      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-      "flagged": "",
-      "id": "live-1796918691090-5",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798079966891,
+  "checkedAt": 1798092832568,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

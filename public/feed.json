@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-25",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Kimi K3.2 Flash on AI Gateway",
+      "summary": "Kimi K3.2 Flash, a smaller model in the Kimi K3 family, is now available on AI Gateway. It offers strong performance at a lower cost, ideal for high-volume and latency-sensitive tasks.",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1798241981465-0",
+      "type": "API & tooling",
+      "models": [
+        "kimi"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-25",
       "source": "arXiv cs.AI",
       "tier": "Primary",
       "section": "innovation",
@@ -2172,23 +2188,9 @@
         "kimi"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "In-Context Tool Registries Improve LLM Reliability",
-      "summary": "Putting full tool registries in context improves tool calling accuracy, reducing false refusals in drug discovery agents.",
-      "url": "https://arxiv.org/abs/2612.15508",
-      "flagged": "",
-      "id": "live-1797016920045-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798233123698,
+  "checkedAt": 1798241981476,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

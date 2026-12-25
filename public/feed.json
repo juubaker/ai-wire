@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-25",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "GeoTENET: Geospatial Agentic Reasoning",
+      "summary": "GeoTENET introduces a plan-execute-review framework for geospatial agents, distinguishing between workflow errors and execution errors. This improves reliability in complex spatial reasoning tasks.",
+      "url": "https://arxiv.org/abs/2612.39907",
+      "flagged": "",
+      "id": "live-1798233123695-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-25",
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
@@ -2172,23 +2186,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Right Answer, Wrong Register",
-      "summary": "A benchmark for Moroccan Arabic evaluates LLMs on code-switched inputs, highlighting gaps in current evaluation methods.",
-      "url": "https://arxiv.org/abs/2612.15506",
-      "flagged": "",
-      "id": "live-1796972038788-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798229442046,
+  "checkedAt": 1798233123698,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

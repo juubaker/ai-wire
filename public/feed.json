@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-25",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Quantized Tensor-Train Compressed Neural Operators",
+      "summary": "Quantized Tensor-Train Compressed Neural Operators reduce model size for 3D extended-magnetohydrodynamics simulations, enabling efficient and scalable training for complex physical systems.",
+      "url": "https://arxiv.org/abs/2612.39875",
+      "flagged": "",
+      "id": "live-1798229442041-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-25",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2172,23 +2186,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "ChronoRAG-G",
-      "summary": "A new RAG method addresses temporal reasoning by preserving slot identities through retrieval and grounding.",
-      "url": "https://arxiv.org/abs/2612.15511",
-      "flagged": "",
-      "id": "live-1796972038788-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798225758254,
+  "checkedAt": 1798229442046,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

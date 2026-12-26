@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-25",
+      "source": "Ollama",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Ollama v0.40.26",
+      "summary": "Ollama v0.40.26 improves tool calling, response speed, and streaming with new features and bug fixes.",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "flagged": "",
+      "id": "live-1798263691550-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-25",
       "source": "Vercel",
       "tier": "Primary",
       "section": "product",
@@ -2172,25 +2186,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Cloudflare",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Open-Sourcing Infire Inference Engine",
-      "summary": "Cloudflare open-sources Infire, an inference engine in Rust with RDMA support, achieving 44% faster prefill than SGLang on Kimi K2.7 Code.",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "flagged": "",
-      "id": "live-1797016920045-1",
-      "type": "API & tooling",
-      "models": [
-        "kimi"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798241981476,
+  "checkedAt": 1798263691556,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

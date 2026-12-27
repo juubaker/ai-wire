@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-26",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Auto Routing on AI Gateway",
+      "summary": "Auto Routing is now available on AI Gateway, enabling dynamic model selection based on request difficulty and performance metrics. This improves cost efficiency and model quality for LLM applications.",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "flagged": "",
+      "id": "live-1798343646975-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-25",
       "source": "Ollama",
       "tier": "Primary",
@@ -2170,25 +2184,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Mozilla Uses GPT-6 Cyber for Firefox Security",
-      "summary": "Mozilla found 146 Firefox bugs using GPT-6 Cyber, showing its effectiveness in security testing. Engineers review findings before fixing them.",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "flagged": "",
-      "id": "live-1797016920045-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798263691556,
+  "checkedAt": 1798343646980,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

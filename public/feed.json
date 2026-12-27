@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "date": "2026-12-27",
+      "source": "Google DeepMind",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Google DeepMind introduces dedicated cryptanalysis safeguards for Gemini, enhancing security against cryptographic attacks. This improves the reliability and safety of deployed models for system builders.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "flagged": "",
+      "id": "live-1798383540897-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-26",
       "source": "Vercel",
       "tier": "Primary",
@@ -2168,25 +2184,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "OpenAI Python SDK",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Python SDK v3.67.0",
-      "summary": "The OpenAI Python SDK v3.67.0 includes new features like GPT-6.3 Astra support, audio inputs, and healthcare models, enhancing developer integration with OpenAI APIs.",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
-      "flagged": "",
-      "id": "live-1797020610940-2",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798343646980,
+  "checkedAt": 1798383540904,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

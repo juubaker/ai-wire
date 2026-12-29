@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-29",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "summary": "A method to detect answer flips in greedy LLM inference, addressing inconsistencies in model outputs without batch-invariant inference.",
+      "url": "https://arxiv.org/abs/2612.41823",
+      "flagged": "",
+      "id": "live-1798549163532-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-29",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2168,23 +2182,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Selective Tool-Context Calibration for MCP Agents",
-      "summary": "Selective tool-context calibration improves accuracy for small LLMs by statistically validating tool choices without training, reducing the cost of full-pool prompting in MCP agent deployments.",
-      "url": "https://arxiv.org/abs/2612.17474",
-      "flagged": "",
-      "id": "live-1797229468462-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798543689567,
+  "checkedAt": 1798549163543,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

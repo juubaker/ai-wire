@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2026-12-29",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Accent Bias in Automatic Speech Recognition",
+      "summary": "A study evaluates ASR systems for South and Southeast Asian English speakers, highlighting accent bias across four models. This research impacts the accuracy and fairness of speech recognition in multilingual applications.",
+      "url": "https://arxiv.org/abs/2612.41478",
+      "flagged": "",
+      "id": "live-1798569288215-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-29",
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
@@ -2168,23 +2182,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation",
-      "summary": "SynthDocQA generates synthetic PDF benchmarks on-the-fly, addressing the limitations of static benchmarks by providing infinite ground truth for enterprise document understanding tasks.",
-      "url": "https://arxiv.org/abs/2612.17476",
-      "flagged": "",
-      "id": "live-1797229468462-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798549163543,
+  "checkedAt": 1798569288221,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

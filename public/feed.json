@@ -2,6 +2,38 @@
   "items": [
     {
       "date": "2026-12-29",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Gemini 4 and Gemini Omni Launch",
+      "summary": "Google released Gemini 4 and Gemini Omni, expanding its AI model lineup with enhanced capabilities for diverse tasks.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "flagged": "",
+      "id": "live-1798577203116-0",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "December AI Updates",
+      "summary": "Google detailed its latest AI updates from December 2026, including new features and improvements across its AI ecosystem.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "flagged": "",
+      "id": "live-1798577203116-1",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-29",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2154,37 +2186,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "FitKV: Fitting the KV Cache Budget to Each Input for Long Context Inference",
-      "summary": "FitKV dynamically adjusts the KV cache budget per input, improving efficiency for long context inference without training. This helps reduce memory usage while maintaining performance for tasks requiring extended context.",
-      "url": "https://arxiv.org/abs/2612.17470",
-      "flagged": "",
-      "id": "live-1797229468462-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
-      "summary": "Millrace introduces a streaming system for speculative decoding, optimizing training efficiency by reducing the need to store all features for large token counts. This improves scalability for large models.",
-      "url": "https://arxiv.org/abs/2612.17468",
-      "flagged": "",
-      "id": "live-1797229468462-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798569288221,
+  "checkedAt": 1798577203126,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

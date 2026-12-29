@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "date": "2026-12-29",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "summary": "AutoResearch-SQL tests LLM agents in improving text-to-SQL models with a budget of 384 GPU-hours, comparing 13 LLMs and six agents training Gemma 4 12B.",
+      "url": "https://arxiv.org/abs/2612.41495",
+      "flagged": "",
+      "id": "live-1798543689555-0",
+      "type": "API & tooling",
+      "models": [
+        "gemma"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "summary": "ReBound prunes Mamba layers to reduce FLOP usage by 10% while maintaining performance, improving prefill efficiency for autoregressive decoding.",
+      "url": "https://arxiv.org/abs/2612.41482",
+      "flagged": "",
+      "id": "live-1798543689555-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "HeadPoseFormer: Low-Latency Head-Pose Prediction on XR Edge Devices",
+      "summary": "HeadPoseFormer predicts head orientation 200 ms ahead using a compact transformer, enabling real-time motion-to-photon latency reduction in XR headsets.",
+      "url": "https://arxiv.org/abs/2612.41559",
+      "flagged": "",
+      "id": "live-1798543689555-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+      "summary": "TAMD balances multiple objectives in LLM decoding without training, using existing expert models to generate responses that optimize for worst-performing dimensions.",
+      "url": "https://arxiv.org/abs/2612.41622",
+      "flagged": "",
+      "id": "live-1798543689555-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "JSocialFact2: Japanese Benchmark for Evaluating LLM Responses to Misinformation",
+      "summary": "JSocialFact2 evaluates LLMs' ability to identify and correct misinformation in real-world social media contexts, using 190 human-verified question-answer pairs.",
+      "url": "https://arxiv.org/abs/2612.41841",
+      "flagged": "",
+      "id": "live-1798543689555-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Google AI",
+      "tier": "Primary",
+      "section": "product",
+      "title": "6 Ways to Stick to 2027 Resolutions with Search",
+      "summary": "Google Search introduces AI Mode, Search Live, and Personal Intelligence to help users stay on track with New Year's resolutions through smarter task management and insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "flagged": "",
+      "id": "live-1798543689555-5",
+      "type": "API & tooling",
+      "models": [
+        "gemini"
+      ],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-27",
       "source": "Google DeepMind",
       "tier": "Primary",
@@ -2094,99 +2182,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-12",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "summary": "New algorithms for multi-objective Boolean optimization leverage preference guidance to handle large solution spaces efficiently.",
-      "url": "https://arxiv.org/abs/2612.15677",
-      "flagged": "",
-      "id": "live-1797063157922-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-12",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "summary": "This work proposes architectural-level co-design for agent harnesses and models, enabling dynamic sub-model programming for better performance.",
-      "url": "https://arxiv.org/abs/2612.15697",
-      "flagged": "",
-      "id": "live-1797063157922-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-12",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "summary": "A report by AI100 outlines the mainstream adoption of generative AI and its societal impact, highlighting key challenges and opportunities.",
-      "url": "https://arxiv.org/abs/2612.15820",
-      "flagged": "",
-      "id": "live-1797063157922-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-12",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "OpenAI Python SDK v3.68.0",
-      "summary": "OpenAI released SDK v3.68.0 with support for agent session expiration, improving reliability in long-running interactions.",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
-      "flagged": "",
-      "id": "live-1797059503236-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "GPT-6.3 Astra Released",
-      "summary": "OpenAI released GPT-6.3 Astra, a new flagship model for complex tasks. It improves on previous Astra models with better long-project follow-through and fewer unnecessary refusals.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "flagged": "",
-      "id": "live-1797020610940-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "GPT-6.3 Astra on AI Gateway",
-      "summary": "Vercel now offers GPT-6.3 Astra on its AI Gateway, enhancing developer tools for coding, engineering, and professional work with improved frontend design and code migration capabilities.",
-      "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
-      "flagged": "",
-      "id": "live-1797020610940-1",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798383540904,
+  "checkedAt": 1798543689567,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

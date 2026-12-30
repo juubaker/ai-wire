@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "date": "2026-12-30",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+      "summary": "A new method treats each neuron as an RL agent, improving scalability for deep networks. This could enhance model training efficiency and robustness.",
+      "url": "https://arxiv.org/abs/2612.41475",
+      "flagged": "",
+      "id": "live-1798607282005-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+      "summary": "This approach improves reinforcement learning by using diverse demonstrations, reducing sample inefficiency and enabling faster training.",
+      "url": "https://arxiv.org/abs/2612.41519",
+      "flagged": "",
+      "id": "live-1798607282005-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+      "summary": "This paper identifies a linear direction in LLMs that encodes code correctness, offering new ways to evaluate and improve model reliability.",
+      "url": "https://arxiv.org/abs/2612.41589",
+      "flagged": "",
+      "id": "live-1798607282005-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-29",
       "source": "Google AI",
       "tier": "Primary",
@@ -2144,51 +2186,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Proof-carrying Hypothesis Testing",
-      "summary": "A new framework for certifying statistical inference by AI, enabling developers to validate hypothesis tests with machine learning models while ensuring correctness and transparency.",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "flagged": "",
-      "id": "live-1797274415780-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "summary": "LLMs are used to generate inspectable, executable trading strategies with external context and code-execution tools for verification.",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "flagged": "no",
-      "id": "live-1797235647669-0",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "FedLatMix: Budgeted Latent Mixing for One-Shot Federated Learning",
-      "summary": "FedLatMix combines latent mixing with knowledge distillation to enable efficient one-shot federated learning with reduced communication overhead.",
-      "url": "https://arxiv.org/abs/2612.17569",
-      "flagged": "no",
-      "id": "live-1797235647669-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798577203126,
+  "checkedAt": 1798607282020,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

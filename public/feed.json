@@ -2,6 +2,22 @@
   "items": [
     {
       "date": "2026-12-30",
+      "source": "Vercel",
+      "tier": "Primary",
+      "section": "product",
+      "title": "Kimi K3.2 Flash on Audited ZDR",
+      "summary": "Kimi K3.2 Flash is now available on Vercel's Audited ZDR tier with pricing details and routing rules.",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "flagged": "",
+      "id": "live-1798682175769-0",
+      "type": "API & tooling",
+      "models": [
+        "kimi"
+      ],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-30",
       "source": "OpenAI",
       "tier": "Primary",
       "section": "product",
@@ -2168,23 +2184,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "arXiv",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "DSALT for Sparse Attention",
-      "summary": "DSALT proposes dynamic sparse attention with landmark tokens to reduce overlap in dense attention without losing long-range context.",
-      "url": "https://arxiv.org/abs/2612.17467",
-      "flagged": "",
-      "id": "live-1797297319884-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798667553470,
+  "checkedAt": 1798682175782,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

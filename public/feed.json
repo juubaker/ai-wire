@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "date": "2026-12-31",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Dory2.0 4B: A Looped Language Model",
+      "summary": "Dory2.0 introduces a looped architecture that improves accuracy with more loops per token, enabling efficient inference across multiple compute budgets without adding parameters.",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "flagged": "",
+      "id": "live-1798705143546-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "ATLAS: Topic Models with LLM Refinement",
+      "summary": "ATLAS combines clustering with LLM-guided refinement to produce accurate, reusable topic models, improving label quality through active learning.",
+      "url": "https://arxiv.org/abs/2612.47363",
+      "flagged": "",
+      "id": "live-1798705143546-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "DECAF: Dynamic Agentic Planning",
+      "summary": "DECAF optimizes budget allocation for agentic planning by coordinating three decisions on a plan graph, reducing costs and improving success rates on complex benchmarks.",
+      "url": "https://arxiv.org/abs/2612.47551",
+      "flagged": "",
+      "id": "live-1798705143546-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "arXiv cs.AI",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "SignoffBench: Approval Behavior in LLM Agents",
+      "summary": "SignoffBench evaluates how LLM agents request user approval, revealing that most pause to alert users before proceeding with critical actions.",
+      "url": "https://arxiv.org/abs/2612.47438",
+      "flagged": "",
+      "id": "live-1798705143546-3",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "CausalMix: Hybrid Causal Discovery",
+      "summary": "CausalMix benchmarks hybrid causal discovery by combining semantic information and numerical data, measuring the contribution of each source to graph recovery.",
+      "url": "https://arxiv.org/abs/2612.47348",
+      "flagged": "",
+      "id": "live-1798705143546-4",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2026-12-30",
       "source": "Vercel",
       "tier": "Primary",
@@ -2110,83 +2180,9 @@
         "gemini"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Benchmark Dependence Collapses for Top-Performing LLMs",
-      "summary": "A study on 4,497 models shows benchmark pairs with high correlation show near-zero or reversed ranking agreement among top-performing models, highlighting flaws in current benchmarking approaches.",
-      "url": "https://arxiv.org/abs/2612.19047",
-      "flagged": "",
-      "id": "live-1797361041004-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "arXiv cs.AI",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Evaluation of Jailbreak Attacks on LLMs is Flawed",
-      "summary": "The paper reveals flaws in evaluating jailbreak attacks on LLMs, showing that popular datasets used in most studies are problematic and do not accurately reflect real-world scenarios.",
-      "url": "https://arxiv.org/abs/2612.19281",
-      "flagged": "",
-      "id": "live-1797361041004-4",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "arXiv cs.LG",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference",
-      "summary": "This paper derives a framework for understanding the cost and speed of serving large language models, providing insights into what API prices reveal about model size and performance.",
-      "url": "https://arxiv.org/abs/2612.19087",
-      "flagged": "",
-      "id": "live-1797361041004-5",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Skydive for Mac",
-      "summary": "Skydive allows ChatGPT to interact with a user's Mac in real time, enabling direct control through typed or voice instructions.",
-      "url": "https://openai.com/index/meet-skydive",
-      "flagged": "",
-      "id": "live-1797297319884-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Codex in Insurance Layer",
-      "summary": "Ollive AI uses Codex and the Decisions API to build an insurance layer for AI liability, flagging potential violations and testing fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "flagged": "",
-      "id": "live-1797297319884-1",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798682175782,
+  "checkedAt": 1798705143561,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

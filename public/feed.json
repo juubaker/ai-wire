@@ -2,6 +2,48 @@
   "items": [
     {
       "date": "2026-12-31",
+      "source": "arXiv 2612.47345",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "RL Post-Training Gains and Seed Noise",
+      "summary": "This study investigates whether reported gains in RL post-training of LLMs exceed seed noise, highlighting the need for rigorous validation.",
+      "url": "https://arxiv.org/abs/2612.47345",
+      "flagged": "",
+      "id": "live-1798769429927-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "arXiv 2612.47325",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "SUTRA: Reinforcement Learning with Verifiable Rewards",
+      "summary": "SUTRA explores how RLVR improves mathematical reasoning by reinforcing sound upstream reasoning through relaxed outcome verification.",
+      "url": "https://arxiv.org/abs/2612.47325",
+      "flagged": "",
+      "id": "live-1798769429927-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "arXiv 2612.47336",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Sketched Influence and Sketch Noise",
+      "summary": "This paper analyzes how random projections in training-data attribution methods affect influence scores, distinguishing damping shifts from sketch noise.",
+      "url": "https://arxiv.org/abs/2612.47336",
+      "flagged": "",
+      "id": "live-1798769429927-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2026-12-31",
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
@@ -2132,57 +2174,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "GPT-6 Cyber Dynamic Weird Machine Programming",
-      "summary": "OpenAI uses GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, revealing some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "flagged": "",
-      "id": "live-1797361041004-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Google Flow Agent Preview",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "flagged": "",
-      "id": "live-1797361041004-1",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Gemini 4 Accelerates Scientific Research",
-      "summary": "Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "flagged": "",
-      "id": "live-1797361041004-2",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798705143561,
+  "checkedAt": 1798769429939,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

@@ -2,6 +2,20 @@
   "items": [
     {
       "date": "2027-01-01",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "TokenDSP: Prompt Compression",
+      "summary": "TokenDSP offers training-free prompt compression for LLMs, reducing token count without relying on supervised classifiers. This lowers inference cost and latency for developers.",
+      "url": "https://arxiv.org/abs/2612.49230",
+      "flagged": "",
+      "id": "live-1798844047566-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2027-01-01",
       "source": "Vercel",
       "tier": "Primary",
       "section": "product",
@@ -2154,23 +2168,9 @@
         "gpt"
       ],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "arXiv cs.CL",
-      "tier": "Primary",
-      "section": "innovation",
-      "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
-      "summary": "New benchmark evaluates legal reasoning in real-world dispute scenarios using LLMs.",
-      "url": "https://arxiv.org/abs/2612.23283",
-      "flagged": "",
-      "id": "live-1797409930217-1",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798838301917,
+  "checkedAt": 1798844047578,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

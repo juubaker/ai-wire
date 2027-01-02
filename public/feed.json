@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2027-01-02",
+      "source": "arXiv cs.LG",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Benchmark Auditor for Evaluation Environments",
+      "summary": "Assay reduces expected loss in benchmark auditing from 474 to 57 by prioritizing defect detection over false alarms.",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "flagged": "",
+      "id": "live-1798913584494-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
       "date": "2027-01-01",
       "source": "arXiv cs.CL",
       "tier": "Primary",
@@ -2152,23 +2166,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Agent Plugins 1.1 with Portable Hooks",
-      "summary": "Vercel introduces Agent Plugins 1.1, enabling portable hooks for agents. This allows plugin authors to package hooks alongside skills, enhancing flexibility in building and deploying AI agents.",
-      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
-      "flagged": "",
-      "id": "live-1797465683566-3",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798859486553,
+  "checkedAt": 1798913584504,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

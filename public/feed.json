@@ -2,6 +2,48 @@
   "items": [
     {
       "date": "2027-01-02",
+      "source": "arXiv 2612.49305",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Introspective Self-Reports Validity",
+      "summary": "This study evaluates the reliability of introspective self-reports in language models, comparing them to external benchmarks.",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "flagged": "",
+      "id": "live-1798918018393-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2027-01-02",
+      "source": "arXiv 2612.49353",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "Covert Group-Conditional Behavior in LLMs",
+      "summary": "A method to detect covert group-conditional behavior in LLMs introduced by fine-tuning or prompting is presented.",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "flagged": "",
+      "id": "live-1798918018393-1",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2027-01-02",
+      "source": "arXiv 2612.49322",
+      "tier": "Primary",
+      "section": "innovation",
+      "title": "MONITOR for Judgment Revision",
+      "summary": "MONITOR is a lightweight metareasoning framework for allocating review based on expected improvement in judgment correctness.",
+      "url": "https://arxiv.org/abs/2612.49322",
+      "flagged": "",
+      "id": "live-1798918018393-2",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2027-01-02",
       "source": "arXiv cs.LG",
       "tier": "Primary",
       "section": "innovation",
@@ -2120,55 +2162,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Google DeepMind",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1, models designed for natural conversations. These models enable real-time, interactive dialogue, enhancing the ability to build conversational AI systems.",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "flagged": "",
-      "id": "live-1797465683566-0",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Google AI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "Gemini Titanium for Cyber Defense",
-      "summary": "Google AI releases Gemini Titanium, a cybersecurity model with state-of-the-art performance for cyber defense. This model improves the security capabilities of LLM systems.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "flagged": "",
-      "id": "live-1797465683566-1",
-      "type": "API & tooling",
-      "models": [
-        "gemini"
-      ],
-      "via": "ollama"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Vercel",
-      "tier": "Primary",
-      "section": "product",
-      "title": "HarnessAgent v2 with Durable Execution",
-      "summary": "Vercel launches HarnessAgent v2, supporting durable execution for AI workflows. This allows agents to recover from crashes and continue sessions across processes, improving reliability in LLM system development.",
-      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
-      "flagged": "",
-      "id": "live-1797465683566-2",
-      "type": "API & tooling",
-      "models": [],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798913584504,
+  "checkedAt": 1798918018401,
   "provider": "ollama",
   "model": "qwen3:8b"
 }

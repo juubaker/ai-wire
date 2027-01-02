@@ -5,6 +5,20 @@
       "source": "arXiv cs.CL",
       "tier": "Primary",
       "section": "innovation",
+      "title": "Self-Critic Reinforcement Learning",
+      "summary": "LLMs can improve themselves by judging their own output, reducing reliance on external supervision. This changes how models are fine-tuned for tasks like math problem solving.",
+      "url": "https://arxiv.org/abs/2612.49345",
+      "flagged": "",
+      "id": "live-1798859486531-0",
+      "type": "API & tooling",
+      "models": [],
+      "via": "ollama"
+    },
+    {
+      "date": "2027-01-01",
+      "source": "arXiv cs.CL",
+      "tier": "Primary",
+      "section": "innovation",
       "title": "TokenDSP: Prompt Compression",
       "summary": "TokenDSP offers training-free prompt compression for LLMs, reducing token count without relying on supervised classifiers. This lowers inference cost and latency for developers.",
       "url": "https://arxiv.org/abs/2612.49230",
@@ -2152,25 +2166,9 @@
       "type": "API & tooling",
       "models": [],
       "via": "ollama"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "OpenAI",
-      "tier": "Primary",
-      "section": "product",
-      "title": "OpenAI Python SDK v3.71.0",
-      "summary": "New SDK version adds webhook management and clarifies API behavior for chat completions.",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
-      "flagged": "",
-      "id": "live-1797409930217-0",
-      "type": "API & tooling",
-      "models": [
-        "gpt"
-      ],
-      "via": "ollama"
     }
   ],
-  "checkedAt": 1798844047578,
+  "checkedAt": 1798859486553,
   "provider": "ollama",
   "model": "qwen3:8b"
 }
